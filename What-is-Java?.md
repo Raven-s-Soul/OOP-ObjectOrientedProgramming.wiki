@@ -1,4 +1,4 @@
-## Storia Java:
+## Storia Java: (estremamente breve)
 
 * Sviluppato dalla Sun Microsystems e pubblicato nella sua versione 1.0 nel 1995.
 * Era pensato per sistemi embedded.

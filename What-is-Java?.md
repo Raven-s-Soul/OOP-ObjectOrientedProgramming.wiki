@@ -10,3 +10,6 @@
 * L’incremento di produttività dei programmatori che lo adottarono.
 * Semplifica alcuni aspetti rispetto al C/C++.
 * Retrocompatibilità.
+* Portabilità. 
+  * ___"Write Once Run Anywhere"___
+  * Linguaggio interpretato **[JVM]** (Consigliato gli LTS)

@@ -5,7 +5,7 @@
 * La NCSA rilasciò Mosaic (1993), uno dei primi browser con interfaccia grafica.
   * Applet (ormai obsoleto)
 
-## Pro:
+## Pros:
 
 * L’incremento di produttività dei programmatori che lo adottarono.
 * Semplifica alcuni aspetti rispetto al C/C++.

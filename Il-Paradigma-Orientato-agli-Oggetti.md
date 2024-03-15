@@ -51,7 +51,26 @@ public void getX(){
 
 ```java
 Punto origine = new Punto();
+// Metodi tramite riferimento
 origine.setX(0);
 origine.setY(0); 
 ```
 
+## Distinzione
+
+`<riferimento-oggetto>.<metodo>(<parametri-attuali>);`
+
+- Variabile Locale
+```java
+Punto x; // <-Var locale
+```
+
+- Riferimento
+```java
+// x var locale di tipo Punto assegnata a un oggetto.
+x.setX(A); // Riferimento del oggetto punto usato per chiamare un metodo.
+```
+- Oggetto
+```java
+public class Punto{}
+```

@@ -75,7 +75,7 @@ x.setX(A); // Riferimento del oggetto punto usato per chiamare un metodo.
 public class Punto{}
 ```
 
-## Terminologia:
+## Terminologia
 - Oggetti o istanze
 
 - Metodi

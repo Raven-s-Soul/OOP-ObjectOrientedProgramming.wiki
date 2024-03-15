@@ -29,7 +29,7 @@
 >
 >`Fabbrica` o `Stampo` di un tipo di oggetto.
 >
-> Costruttori <!TODO>
+> #### Costruttori [Argomento di lezioni future]
 >
 >`Punto.java` - Notare il nome del file deve essere uguale al nome della classe.
 

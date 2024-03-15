@@ -1,4 +1,3 @@
 Welcome to the OOP-ObjectOrientedProgramming wiki!
 
-* Lorem ipsum
-  * lorem
+Auto form Ctrl+A->Ctrl+I 

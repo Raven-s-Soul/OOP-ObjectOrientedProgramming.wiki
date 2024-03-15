@@ -30,8 +30,8 @@
 >`Fabbrica` o `Stampo` di un tipo di oggetto.
 >
 > Costruttori <!TODO>
-
-`Punto.java` - Notare il nome del file deve essere uguale al nome della classe.
+>
+>`Punto.java` - Notare il nome del file deve essere uguale al nome della classe.
 
 ```java
 public class Punto{
@@ -74,3 +74,6 @@ x.setX(A); // Riferimento del oggetto punto usato per chiamare un metodo.
 ```java
 public class Punto{}
 ```
+
+terminologia:
+Oggetti o istanze:

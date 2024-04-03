@@ -1,5 +1,7 @@
-Welcome to the OOP-ObjectOrientedProgramming wiki!
-
+## Welcome to the OOP-ObjectOrientedProgramming wiki!
+- *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
+- *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
+## Indice
 - [X/03] [Introduzione a Java](./What-is-Java%3F) (POO-01)
    - [Installazione](./Installazione)
    - [Compilare](./Compilare)
@@ -13,4 +15,5 @@ Welcome to the OOP-ObjectOrientedProgramming wiki!
 - [12/04] Quiz in itinere
 - [14/04] Homework 1
 
+## Small things
 Auto form Ctrl+A->Ctrl+I 

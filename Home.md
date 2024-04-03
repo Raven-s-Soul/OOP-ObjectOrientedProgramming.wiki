@@ -2,6 +2,7 @@ Welcome to the OOP-ObjectOrientedProgramming wiki!
 
 - [] [Introduzione a Java](./What-is-Java%3F) (POO-01)
    - [Installazione](./Installazione)
+   - [Compilare](./Compilare)
 - [] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
 - [] Oggetti e Riferimento (POO-03)
 - [] Gestione Memoria (POO-04)

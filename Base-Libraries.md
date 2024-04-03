@@ -115,3 +115,45 @@ package nome-package;
 ```
 - La dichiarazione di appartenenza ad un package deve comparire all’inizio del file
 - Una classe può appartenere al più ad un package
+
+### Convenzione dei nomi
+- Il nome di un package deve essere univoco.
+- A tal fine di solito il nome del package comprende il nome del dominio Internet dell’organizzazione, scritto in ordine inverso
+```java
+package it.uniroma3.diadia;
+```
+
+```java
+//classe può essere usata al di fuori del
+//package solo se è dichiarata pubblica
+package it.uniroma3.diadia;
+public class Stanza {
+...
+}
+```
+
+- Il nome di un package possiede una struttura gerarchica
+- Tale struttura deve trovare corrispondenza diretta nel file system
+- Ad esempio le classi del package
+
+```java
+it.uniroma3.diadia
+```
+
+devono essere memorizzate nella cartella
+```java
+it/uniroma3/diadia
+```
+
+### IDE si occupa di tutto nel compilare.
+Implementazione sul compilare tramite non IDE non inclusa nei appunti attuali.
+
+# Ricapitolazione
+- Java offre un insieme estremamente vasto e ricco di librerie
+- Le librerie sono documentate in un formato standard
+- Nella definizione delle nostre classi è possibile creare automaticamente documentazione standard
+- Usando opportunamente i commenti javadoc
+- Le librerie (e le applicazioni) sono organizzati in package
+- Creazione di uno spazio univoco dei nomi
+- Raggruppamento delle classi
+- Definizione di un nuovo livello di visibilità

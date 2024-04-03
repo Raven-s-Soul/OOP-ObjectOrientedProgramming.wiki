@@ -103,3 +103,15 @@ possiede per controllare la qualità interna del codice
    - Vedremo come organizzare metodicamente refactoring e testing
 
 ### Linee Guida
+- Domande comuni
+   - Quanto dovrebbe essere lunga una classe?
+   - Quanto dovrebbe essere lungo un metodo?
+
+- Possiamo rispondere in termini di coesione e accoppiamento
+
+- Un metodo è troppo lungo se è responsabile di più di un compito logico
+- Una classe è troppo complessa se rappresenta più di un concetto, se ha più di una responsabilità
+
+- *Nota*: queste sono linee guida – solo attraverso l’esperienza si riescono a concretizzare
+
+Esercizio su DiaDia

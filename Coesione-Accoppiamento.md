@@ -1,3 +1,5 @@
+# TODO Migliorare e comprimere
+
 ## Argomenti
 - Accoppiamento
 - Coesione

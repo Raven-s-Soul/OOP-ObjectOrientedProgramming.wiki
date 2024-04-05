@@ -78,7 +78,7 @@ java.lang.NullPointerException
 >
 > ***Prevenendo la regressione***
 
-***Esercizio 17***
+***Esercizio p.17***
 
 ### Codice di Test
 > - Accanto al codice di produzione si sviluppa sempre del codice di test

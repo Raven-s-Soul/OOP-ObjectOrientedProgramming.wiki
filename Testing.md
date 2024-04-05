@@ -152,3 +152,89 @@ JUnit: assertEquals()
 > [!WARNING]
 > ### Per compilare ed eseguire i test, devono essere presenti le librerie di JUnit nel *classpath*
 > Il resto per JUnit ed Eclipse vedere sulle slide del prof.
+> - barra verde: il test è andato a buon fine
+> - barra blue: il test è fallito violando una asserzione
+> - barra rossa: il test è fallito causando un errore
+> 
+> Una nuova cartella "Source code" chiamato *test*
+> 
+> Può convenire fattorizzare il codice di creazione di questi oggetti. Ad es.
+> - utilizzando metodi *setUp()*
+> - mediante i cosidetti factory methods
+>
+> L’annotazione *@BeforeEach* è possibile indicare quali metodi eseguire prima di ciascuna invocazione di un test-case
+>
+> 
+```java
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+public class SequenzaTest {
+  private Sequenza positivi; //Fixture
+  private Sequenza negativi; //
+  
+  @BeforeEach // Metodo eseguito prima di ogni invocazione di test-case
+  public void setUp() { 
+  ...
+  }
+
+  @Test
+  public void testMassimoPositivi() {...}
+  @Test
+  public void testMassimoNegativi() {...}
+
+}
+```
+
+#### l’Importanza dei Nomi (Nomi Auto-esplicativi)
+### Qualità dei Test-Case
+Lunghezza ottimale, sarebbe il minimo possibile una linea di codice.
+
+E’ possibile perseguire questo obiettivo utilizzando alcuni accorgimenti
+- fixtures
+- factory methods
+- minimalità
+
+## Factory Methods
+Fattorizzare il codice di creazione della fixture. (Funzioni di supporto)?
+
+## Minimali
+L’uso di test minimali rende molto più semplice la ricerca degli errori
+- Nulla è più minimale di una sequenza vuota!
+```java
+public class Sequenza {
+...
+  public int massimo() {
+    if (this.sequenza.length==0)
+    throw new java.util.NoSuchElementException();
+    // ...
+  }
+}
+
+// FIX
+  @Test(expected = java.util.NoSuchElementException.class)
+  public void testMassimoDiSequenzaVuota() {
+    new Sequenza().massimo();
+  }
+```
+
+### *“Si nasce minimali, non ci si diventa”*
+- Conviene sempre partire dai test più semplici, perché sono quelli che permetteranno di rimuovere la maggior parte dei bug il minor sforzo possibile
+- E’ poi naturale aumentare, via via, la complessità degli scenari di testing
+
+- Uno dei più gravi e purtroppo frequenti errori di chi viene introdotto allo unit-testing è aspettare la fine della scrittura di tutto il codice principale per cominciare a scrivere il codice di test
+
+E’ la scelta peggiore! si massimizzano i costi di scrittura dei test e si minimizzano i benefici.
+
+Risulta più conveniente scriverli continuativamente, durante o addirittura prima della scrittura del codice principale.
+
+Testing Continuo - Skip
+
+Testing - Punto di Vista di un Programmatore-Utilizzatore (3) - Skip
+
+Test Driven Development - Skip
+
+Sviluppo Guidato dai Test - Skip
+
+Motivazioni del Testing: Conclusioni - Skip

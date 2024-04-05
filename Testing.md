@@ -68,6 +68,15 @@ java.lang.NullPointerException
 > - Il test non ha successo:
 >    - bug dovrebbe risultare facilmente localizzabile
 > 
-> Testing vs Regressione
+> ## Testing vs Regressione
+> Se il test:
+> - funzionava subito prima di effettuare un modifica
+> - ma smette di funzionare subito dopo aver effettuato la modifica
+> 
+> E’ altamente probabile che l’errore è stato appena introdotto con la modifica
+> - Ricerca «locale» e quindi economica
+>
+> ***Prevenendo la regressione***
+
 
 ***Esercizio 17***

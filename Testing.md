@@ -1,5 +1,5 @@
 
-### Sommario
+## Sommario
 > - Errori nel software
 >    - errori di compilazione vs bug
 >    - località dei bug
@@ -78,5 +78,77 @@ java.lang.NullPointerException
 >
 > ***Prevenendo la regressione***
 
-
 ***Esercizio 17***
+
+### Codice di Test
+> - Accanto al codice di produzione si sviluppa sempre del codice di test
+> - Unico motivo di esistere del codice di test è quello di verificare la correttezza a tempo di esecuzione del codice principale
+> - ma non fa parte del codice consegnato a fine progetto
+
+#### Unitari Automatici (unit-testing automatico)
+> - si codificano nel medesimo linguaggio di programmazione
+> - ***framework (JUnit)***
+
+#### Test su frammenti di un sistema piuttosto che sull’intero sistema
+> Concettualmente un test unitario si articola in questi passi
+> 1) mettere uno o più oggetti da testare in un stato iniziale ben noto
+> 2) invocare i metodi degli oggetti
+> 3) controllare che alla fine gli oggetti si trovino nello stato atteso
+
+Automazione dei Test - Skip
+
+Automazione Artigianale - Skip
+
+Soluzione Artigianale - Skip
+
+Automazione del Testing - Skip
+
+### Esistono vari strumenti per assistere il programmatore nel testing, ed in particolare nello unit-testing *JUnit*
+```java
+import static org.junit.jupiter.api.Assertions..*;
+import org.junit.jupiter.api.Test;
+// import di classi ed annotazioni Junit
+public class SequenzaTest {
+
+// test-case
+@Test // Annotazione di metodo come test-case
+public void testMassimoPositivi() {
+  Sequenza seq = new Sequenza(5);
+  seq.setElemento(0,1);
+  seq.setElemento(1,5);
+  seq.setElemento(2,8);
+  seq.setElemento(3,3);
+  seq.setElemento(4,4);
+  assertEquals(8, seq.massimo()); // Asserzione
+}
+
+// test-case
+@Test
+public void testMassimoegativi() {
+  ...
+  ...
+}
+...
+}
+```
+
+JUnit: Struttura Classi di Test (1)
+
+JUnit: Struttura Classi di Test (2)
+
+JUnit: Asserzioni
+
+JUnit: Metodi assertXYZ()
+
+JUnit: assertEquals()
+
+### Le “Tre Fasi” in Pratica
+>
+> 1) mettere un “frammento” del sistema in un stato iniziale noto
+> - il frammento comprende un solo oggetto Sequenza opportunemente popolato di valori (nell’es. si tratta di interi tutti positivi)
+> 2) inviare una serie di sollecitazioni (seq.massimo())
+> 3) controllare tramite asserzioni che si raggiunga lo stato finale atteso (assertEquals(...))
+
+> [!WARNING]
+> ### Per compilare ed eseguire i test, devono essere presenti le librerie di JUnit nel *classpath*
+> Il resto per JUnit ed Eclipse vedere sulle slide del prof.

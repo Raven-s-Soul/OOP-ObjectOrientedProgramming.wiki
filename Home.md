@@ -13,6 +13,7 @@
 - [3/04] [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
 - [3/04] DiaDia (1)
 - [5/04] [Testing](./Testing) (POO-08)
+- [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
 - [12/04] Quiz in itinere
 - [14/04] Homework 1
 

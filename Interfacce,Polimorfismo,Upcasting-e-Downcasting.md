@@ -174,16 +174,152 @@ L'overloading dei metodi viene risolto dal compilatore, quindi staticamente
 
 #### L'overloading si risolve vedendo i tipi statici, il late-binding vedendo i tipo dinamici.
 
+> [!TIP]
+> Consigliato fare gli es.
+>
+
 ## Interfacce come ruolo
+>Una classe può implementare più di una interface.
+>
+>Ciascuna interface implementata da una classe rappresenta uno specifico "ruolo" che la classe può assumere.
+>
+>Ragionare sui ruoli (ed usare le potenzialità del polimorfismo) ci aiuta a produrre codice altamente riutilizzabile.
 
-
+>Un problema noto che si presta naturalmente ad un comportamento polimorfo degli oggetti interessati: l'ordinamento.
+>
+>Supponiamo di avere una classe che modella un "orario", espresso in ore e minuti.
+>
+>Supponiamo di voler ordinare una collezione di oggetti.
 
 ```java
-
+public class Orario {
+  private int ore;
+  private int minuti;
+  public Orario(int ore, int minuti) {
+    this.ore = ore;
+    this.minuti = minuti;
+  }
+  public int getOre() {
+    return this.ore;
+  }
+  public int getMinuti() {
+    return this.minuti;
+  }
+  public boolean minoreDi(Orario o) {
+    if (this.getOre() > o.getOre())
+      return false;
+    if (this.getOre() == o.getOre())
+      return (this.getMinuti() < o.getMinuti());
+      return true;
+  }
+  public String toString() {
+    return this.getOre()+":"+this.getMinuti();
+  }
+}
 ```
+// TODO Better
+
+Per ordinare la collezione creiamo una opportuna classe che offre questa funzionalità attraverso il metodo ordina(Orario[]).
+
+Scriviamo il codice (usiamo un qualsiasi algoritmo di ordinamento, cfr. corso Fondamenti, ad esempio il «selection sort»)
+- vedi classe OrdinatoreOrari
+
 ```java
+public class OrdinatoreOrari {
 
+  public static void ordina(Orario[] lista) {
+    int imin;
+    for (int ord=0; ord<lista.length-1; ord++) {
+      imin = ord;
+      for (int i=ord+1; i<lista.length; i++)
+        if (lista[i].minoreDi(lista[imin])) {
+          Orario temp=lista[i];
+          lista[i]=lista[imin];
+          lista[imin]=temp;
+        }
+      }
+    }
+  }
+}
 ```
+Affinché gli oggetti dell'array possano essere ordinati, l'unica proprietà che questi oggetti devono avere è quella di possedere un metodo minoreDi(Orario).
+
+In altri termini l'ordinamento funziona su oggetti che sappiano interpretare il ruolo di «essere confrontati»
+
+Creiamo l'interface Comparabile: gli oggetti delle classi che la implementano sono in grado di essere confrontati tramite il metodo minoreDi(Comparabile)
+
 ```java
-
+public interface Comparabile {
+  public boolean minoreDi(Comparabile c);
+}
 ```
+
+```java
+public class Ordinatore {
+
+  public static void ordina(Comparabile[] lista){
+    int imin;
+    for (int ord=0; ord<lista.length-1; ord++){
+      imin = ord;
+      for (int i=ord+1; i<lista.length; i++)
+        if (lista[i].minoreDi(lista[imin])){
+          Comparabile temp=lista[i];
+          lista[i]=lista[imin];
+          lista[imin]=temp;
+        }
+      }
+    }
+  }
+}
+```
+
+```java
+public class Orario implements Comparabile {
+...
+
+public boolean minoreDi(Comparabile c) {
+  Orario o;
+  o = (Orario)c;
+  if (this.getOre() > o.getOre())
+    return false;
+  if (this.getOre() == o.getOre())
+    return (this.getMinuti() < o.getMinuti());
+    return true;
+  }
+  ...
+}
+```
+
+Per rispettare l'interface Comparabile il
+metodo minoreDi() deve prendere come
+parametro un oggetto Comparabile
+
+public boolean minoreDi(Comparabile c)
+
+• Quando però scriviamo il codice, dobbiamo
+poter usare i metodi specifici della classe
+Orario (altrimenti non potremmo
+implementare il metodo!)
+• Il compilatore non ce lo permette: il tipo
+statico del parametro è Comparabile
+
+È necessaria allora una “forzatura” sul tipo
+del parametro
+• In particolare forziamo l’utilizzo (a tempo
+statico ed anche dinamico>>) del sottotipo
+• Questa operazione viene chiamata
+downcasting (in opposizione all’upcasting)
+
+Quando si opera il downcasting:
+• Informiamo il compilatore che vogliamo
+“forzarlo” ad usare un certo tipo statico
+• Lo stesso introduce (a tempo statico, durante la
+compilazione) nel codice oggetto un controllo
+da eseguirsi a tempo dinamico, durante
+l’esecuzione: la macchina virtuale verifica che
+l'operazione sia lecita e possibile
+• Ovvero verifica che l'oggetto sia di un tipo dinamico
+effettivamente sottotipo del tipo statico forzato
+• In caso contrario il programma abortisce
+sollevando una eccezione di tipo
+java.lang.ClassCastException

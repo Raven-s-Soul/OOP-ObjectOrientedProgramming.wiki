@@ -1,6 +1,3 @@
-## Sommario
-> 
-
 ## Esercizio L.java
 ```java
 interface  C {
@@ -51,4 +48,6 @@ a1.dim(a);
 - dim invocata dal tipo dinamico di ***a1***, mentre di ***a*** il tipo statico.
 
 `L'interprete decide in run-time quale funzione in base al tipo dinamico.`
+
+## Polimorfismo Esercitazione
 

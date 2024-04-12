@@ -2,13 +2,13 @@
 - *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
 - *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
 ## Indice
-- [X/03] [Introduzione a Java](./What-is-Java%3F) (POO-01)
+- [11/03] [Introduzione a Java](./What-is-Java%3F) (POO-01)
    - [Installazione](./Installazione)
    - [Compilare](./Compilare)
-- [X/03] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
-- [X/03] Oggetti e Riferimento (POO-03)
-- [X/03] Gestione Memoria (POO-04)
-- [X/03] Costruttori String & Array (POO-05)
+- [15/03] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
+- [18/03] Oggetti e Riferimento (POO-03)
+- [25/03] Gestione Memoria (POO-04)
+- [27/03] Costruttori String & Array (POO-05)
 - [3/04] [Java Base Libraries & documentazione-package](./Base-Libraries) (POO-06)
 - [3/04] [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
 - [3/04] DiaDia (1)

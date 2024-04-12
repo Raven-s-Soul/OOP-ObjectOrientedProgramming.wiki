@@ -15,8 +15,9 @@
 - [5/04] [Testing](./Testing) (POO-08)
 - [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
 - [10/04] Non a lezione
-- [12/04] Quiz in itinere
+- [12/04] 
 - [14/04] Homework 1
+- ~~[12/04]~~ [19/04] Quiz in itinere
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

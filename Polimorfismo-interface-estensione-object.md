@@ -111,8 +111,25 @@ public class Studente extends Persona {
 }
 ```
 
-
+Esempi Poliformismi
 ```java
+public class ProvaPersona {
+  public static void main(String[] args) {
+    Persona p = new Studente("Paolo", "123456");
+    p.setNome("Anna");
+    System.out.println(p.getNome());
+    Studente s = new Studente("Luigi","654321");
+    s.setNome("Antonio");
+  }
+}
+
+public class RiProvaPersona {
+  public static void main(String[] args) {
+  Persona p = new Studente("Paolo", "123456");
+  p.setNome("Anna");
+  p.setMatricola("33333"); // NON COMPILA!
+  }
+}
 ```
 ```java
 ```

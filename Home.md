@@ -17,7 +17,7 @@
 - [10/04] Non a lezione
 - [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
 - [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
-- [15/04] [Polimorfismo: Studio di caso]() (POO-11)
+- [15/04] [Polimorfismo: Studio di caso](./Polimorfismo:-Studio-di-caso) (POO-11)
 - ~~[12/04]~~ [19/04] Quiz in itinere
 
 ## Small things

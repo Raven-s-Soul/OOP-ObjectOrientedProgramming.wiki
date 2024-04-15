@@ -17,6 +17,7 @@
 - [10/04] Non a lezione
 - [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
 - [14/04] Homework 1
+- [15/04] 
 - ~~[12/04]~~ [19/04] Quiz in itinere
 
 ## Small things

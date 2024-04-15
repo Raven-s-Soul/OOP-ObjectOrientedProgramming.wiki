@@ -131,9 +131,17 @@ public class RiProvaPersona {
   }
 }
 ```
+Se il metodo è ridefinito (overriding) si utilizza l'implementazione della classe estesa
+- In definitiva si sceglie sempre l'implementazione del tipo dinamico
 ```java
+@Override
+public String toString() {
+  return this.getNome() + " " + this.getMatricola();
+}
 ```
+pag 35
 ```java
+
 ```
 ```java
 ```

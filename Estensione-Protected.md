@@ -1,1 +1,97 @@
-.
+## Sommario:
+>- Estensione nel caso di studio
+>- Chiamate a metodi della superclasse
+>- Accesso protetto ai membri
+>- Overriding di metodi
+>- Ancora sull'ereditarietà multipla
+>- La gerarchia dei tipi
+>- Considerazioni finali sui tipi
+>- Esercizio: Overriding for Overloading
+
+DiaDia con stanze "magiche":
+- Stanza ordinaria, ha una descrizione, possiede una collezione di uscite, e può ospitare una collezione di attrezzi.
+> - dopo N volte che in tale stanza viene posato (aggiunto) un qualsiasi attrezzo da parte del giocatore, la stanza inizierà a comportarsi «magicamente».
+>   - l'attrezzo con nome 'chiave' e peso 2, la stanza memorizza un attrezzo con nome 'evaihc' e peso 4.
+>- quando la stanza non si comporta magicamente, il comportamento rimane quello usuale.
+>
+>- stanza magica deve poter essere usata in qualsiasi punto in cui usiamo oggetti Stanza
+>
+
+### Cosa serve:
+>
+> - contatoreAttrezziPosati: memorizza il numero di attrezzi posati (aggiunti)
+> - sogliaMagica: memorizza il numero di attrezzi da posare prima che si attivi il comportamento «magico» della stanza
+> - SOGLIA_MAGICA_DEFAULT: valore di default per la soglia
+>
+> #### metodo privato:
+>- private Attrezzo modificaAttrezzo(Attrezzo attrezzo) 
+>   - che restituisce un attrezzo a partire dall'attrezzo passato come parametro
+>- ridefinisce il metodo addAttrezzo(Attrezzo attrezzo) per implementare l'effetto magico
+>- ha due costruttori: uno prende nome e soglia, l'altro solo il nome (e imposta la soglia al valore di default)
+
+```java
+public class StanzaMagica extends Stanza {
+    private static final int SOGLIA_MAGICA_DEFAULT = 3;
+    private int contatoreAttrezziPosati;
+    private int sogliaMagica;
+
+    public StanzaMagica(String nome) {
+        this(nome, SOGLIA_MAGICA_DEFAULT);
+    }
+
+    public StanzaMagica(String nome, int soglia) {
+        super(nome);
+        this.contatoreAttrezziPosati = 0;
+        this.sogliaMagica = soglia;
+    }
+
+    @Override
+    public boolean addAttrezzo(Attrezzo attrezzo) {
+        // Implement addAttrezzo method...
+        return false;
+    }
+
+    private Attrezzo modificaAttrezzo(Attrezzo attrezzo) {
+        StringBuilder nomeInvertito = new StringBuilder(attrezzo.getNome()).reverse();
+        int pesoX2 = attrezzo.getPeso() * 2;
+        return new Attrezzo(nomeInvertito.toString(), pesoX2);
+    }
+}
+
+```
+
+```java
+@Override
+public boolean addAttrezzo(Attrezzo attrezzo) {
+    this.contatoreAttrezziPosati++;
+    if (this.contatoreAttrezziPosati > this.sogliaMagica) {
+        attrezzo = this.modificaAttrezzo(attrezzo);
+    }
+    return super.addAttrezzo(attrezzo);
+}
+```
+>- I membri private della classe base non sono accessibili dall'esterno nemmeno da una sottoclasse
+>- In Java esiste un altro modificatore di accesso, che consente di definire campi a cui sia consentito l’accesso da sottoclassi
+#### È il modificatore di accesso `protected`
+>- Un membro di una superclasse con accesso protetto è visibile a tutte le sottoclassi
+> *Indipendentemente dal package di appartenenza*
+
+```java
+class Stanza {
+  private String descrizione;
+  protected Attrezzo[] attrezzi;
+  protected numeroAttrezzi;
+...
+}
+```
+
+
+
+```java
+```
+```java
+```
+```java
+```
+```java
+```

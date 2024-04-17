@@ -20,7 +20,7 @@
 - [15/04] [Polimorfismo: Studio di caso](./Polimorfismo:-Studio-di-caso) (POO-11)
    - [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
 - [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
-   - [Estensione Protected](./) (POO-13)
+   - [Estensione Protected](./Estensione-Protected) (POO-13)
 - ~~[12/04]~~ [19/04] Quiz in itinere
 
 ## Small things

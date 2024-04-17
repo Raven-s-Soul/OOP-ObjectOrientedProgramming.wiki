@@ -86,7 +86,9 @@ class Stanza {
 ```
 
 ### [Livelli di visibilità in Java](https://it.wikibooks.org/wiki/Java/Modificatori_di_accesso)
+![Livelli di visibilità in Java Immagine esplicativa](https://www.iprog.it/blog/wp-content/uploads/2014/03/Schermata-2014-03-22-alle-13.25.24.png)
 
+`Default` o chiamata `Package Private`.
 
 ```java
 ```

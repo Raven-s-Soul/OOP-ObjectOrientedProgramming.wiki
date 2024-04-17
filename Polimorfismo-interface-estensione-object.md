@@ -215,3 +215,5 @@ public boolean equals(Object o) {
 ```
 Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
 - `@Override` risolve problemi.
+
+#### Dire object è come dire di non sapere il tipo, tipo il (*void) in C.

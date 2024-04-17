@@ -139,9 +139,79 @@ public String toString() {
   return this.getNome() + " " + this.getMatricola();
 }
 ```
-pag 35
-```java
+# [17/04] Parte 2 
+- From pag 35
 
+## Come usare il poliformismo tra istanze di sotto classi
+
+```java
+public class AltraProvaStudente{
+  public static void main(String[] args) {
+
+    Studente studente = new Studente("Paolo", "123456");
+    Persona persona = new Studente("Anna", "654321");
+
+    System.out.println(studente.toString());
+    System.out.println(persona.toString());
+  }
+}
+```
+Macchina virtuale è l'unica che può creare gli oggetti tramite new e i costruttori.
+
+#### Il costruttore di una classe estesa deve inizializzare:
+- direttamente le proprie variabili di istanza
+- indirettamente quelle ereditate dalla classe base
+
+>Costruttore di `studente` delega chiama il costruttore di `persona`.
+>
+>Questa operazione in Java si effettua chiamando dal corpo del costruttore della classe estesa il costruttore della classe base mediante la parola chiave `super()` e specificando i parametri attuali del costruttore della classe base tipicamente sulla base dei parametri formali ricevuti.
+```java
+public Studente(String nome, String matricola) {
+  super(nome);
+  this.matricola = matricola;
+}
+```
+
+In assenza di una chiamata esplicita, il compilatore ne inserisce automaticamente una al costruttore no-arg della superclasse.
+
+#### La chiamata al costruttore della classe base deve essere la prima istruzione nel corpo del costruttore della classe estesa.
+
+## La Classe Object
+- Radice della gerarchia di tipi della classi di java.
+
+E' una classe antenata, non esplicitamente dichiarata (offerta da java) l'estensione e derivazione dalla stessa.
+- Metodi che hanno senso su tutti gli oggetti. (Tipo `toString()` -> `NomeClasse@indirizzoDiMemoria` )
+
+*Documentazione di JavaDoc*:
+```java
+String toString();
+boolean equals(Object O);
+...
 ```
 ```java
+@Override
+public String toString() {
+  return this.nome;
+}
 ```
+- Stampa il nome non piu `Classe@indirizzoDiMemoria`
+
+### Equals
+```java
+// public class TestPersona 
+@Test
+public void testEquals() {
+  Persona p1 = new Persona("Paolo");
+  Persona p2 = new Persona("Paolo");
+  assertEquals(p1, p2);
+}
+
+// public class  persona
+@Override // overrides equals(Object o) di java.lang.Object
+public boolean equals(Object o) {
+  Persona that = (Persona)o; // ← (downcast)
+  return this.getNome().equals(that.getNome());
+}
+```
+Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
+- `@Override` risolve problemi.

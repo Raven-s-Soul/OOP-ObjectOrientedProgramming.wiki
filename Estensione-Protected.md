@@ -90,6 +90,23 @@ class Stanza {
 
 `Default` o chiamata `Package Private`.
 
+
+### Esercizio
+>- Reimplementare StanzaMagica anche utilizzando l'estensione tra classi, impostando il modificatore di accesso delle variabili attrezzi e numeroAttrezzi della classe base Stanza a protected (anziché private)
+>- Le successive evoluzioni del nostro studio di caso saranno un’occasione per vedere quali problemi la violazione dell'information hiding può comportare durante la manutenzione del codice...
+
+### Controvarianza dei livelli di visibilità
+Principio di Sostituzione (Faro nello studio della ereditarietà).
+- sovrascritto → sovrascrivente
+   - protected → protected
+   - protected → public
+   - public → public
+
+Si può solamente allargare la visibilità, ma non si può togliere scendendo giù la gerarchia dei tipi.
+
+pag 25
+
+
 ```java
 ```
 ```java

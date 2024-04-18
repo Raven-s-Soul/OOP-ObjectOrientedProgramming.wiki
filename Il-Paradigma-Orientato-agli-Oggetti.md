@@ -18,6 +18,7 @@
 > Puntatori usati nei oggetti.
 >
 
+
 > [!NOTE]
 > ## Comportamento degli oggetti
 >
@@ -57,6 +58,12 @@ origine.setY(0);
 ```
 
 ## Distinzione
+> [!CAUTION]
+> #### Variabili locali: 
+>> variabili dichiarate all'interno di una classe ma all'esterno dei metodi.
+>
+> #### Variabili di istanza: 
+>> variabili create all'interno di un metodo o di un costruttore.
 
 `<riferimento-oggetto>.<metodo>(<parametri-attuali>);`
 

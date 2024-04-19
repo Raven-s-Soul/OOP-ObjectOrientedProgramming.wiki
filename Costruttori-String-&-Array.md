@@ -66,13 +66,48 @@ string.replace(stringa1,stringa2);
 ```
 
 ## toString()
+È possibile cambiare questo comportamento implementando di segnatura:
+```java
+public String toString()
+```
+*Restituisce la rappresentazione dell’oggetto sotto forma di stringa.*
 
+## Diagramma delle Classi
+- Diagrammi UML
+- Vedere slide prof.
 
+## Tipi Primitivi in Java
 ```java
+boolean // vero (true) o falso (false)
+char    // caratteri Unicode 2.1 (16-bit)
+byte    // interi a 8 bit (con segno e in C2)
+short   // interi a 16 bit (con segno in C2)
+int     // interi a 32 bit (con segno in C2)
+long    // interi a 64 bit (con segno in C2)
+float   // numeri in virgola mobile a 32-bit
+double  // numeri in virgola mobile a 64-bit
 ```
+
+## Array
 ```java
+int[] array;          // Uguale
+//int array[];        // Uguale
+array = new int[10];  // Creato
+int[] a = {21,12,23,34,15,21,7,80,1,-21};
 ```
+
+## Costanti
+A tal fine si usa la parola chiave `final`
 ```java
+final double NUMERO_MASSIMO_DIREZIONI = 4;
+NUMERO_MASSIMO_DIREZIONI = 20; // ERR. COMPILAZIONE
 ```
+
+## Variabili di Classe
+***Talvolta è utile avere variabili che devono essere condivise da tutti gli oggetti della stessa classe: variabili di classe***
+- `static`
 ```java
+private static int perTutti;
 ```
+
+#### Esercizi

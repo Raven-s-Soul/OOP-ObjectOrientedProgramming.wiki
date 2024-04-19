@@ -25,6 +25,7 @@
 - [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
    - [Estensione Protected](./Estensione-Protected) (POO-13)
 - ~~[12/04]~~ [19/04] Quiz in itinere
+   - [Estensione Protected](./Estensione-Protected) (POO-13) 
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

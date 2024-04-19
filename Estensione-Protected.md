@@ -118,11 +118,33 @@ In Java una classe può essere estesa da molte classi, ma ogni classe estende se
 #### Linearizzazione della derivazione delle classi (Non Java)
 
 > Java si adotta una scelta molto conservativa:
-> - una classe può implementare tante interfacce
+> - ***una classe può implementare tante interfacce***
 > - ma può estendere sempre e solo una unica superclasse
 
+***Mixin***: Derivazione delle classi ma completamente distaccate.
+
+## Implementazione di più Interfacce
 ```java
+public interface Persona {...}
+public class Dirigente implements Impiegato, Persona {...}
 ```
+
+### Gerarchia delle Classi Lineare
+In Java 8+
+- metodi di interface con implementazioni di default
+
+### L’importanza dei Tipi
+La scelta dei corretti tipi da definire in un programma è un delicato esercizio di modellazione.
+
+## Malattie:
+>- «stringhite» `uso intensificato di stringhe rispetto ad altri tipi`
+>- «mappite» `uso esagerato di collections`
+>- [String](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html) vs [StringBuilder](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/StringBuilder.html)
+>   - StringBuilder si usa per oggetti mutabili
+>   - String immutabile
+>   - Non sono direttamente connessi tranne che per [CharSequence](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/CharSequence.html)
+>
+
 ```java
 ```
 ```java

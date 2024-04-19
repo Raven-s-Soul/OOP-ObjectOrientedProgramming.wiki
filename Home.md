@@ -1,6 +1,7 @@
 ## Welcome to the OOP-ObjectOrientedProgramming wiki!
 - *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
 - *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
+- *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
 ## Indice
 - [11/03] [Introduzione a Java](./What-is-Java%3F) (POO-01)
    - [Installazione](./Installazione)

@@ -84,9 +84,6 @@ public class Punto{}
 
 ## Terminologia
 - Oggetti o istanze
-
 - Metodi
-
 - Variabili di Istanza
-
 - Riferimento

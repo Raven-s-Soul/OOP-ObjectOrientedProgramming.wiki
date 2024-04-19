@@ -57,8 +57,8 @@ public void metodo (int Valore){
 ```
 
 ## Convenzione di Stile
-- Adottiamo comunque la convenzione di usare sempre e comunque this per referenziare variabili di istanza
+Adottiamo comunque la convenzione di usare sempre e comunque this per referenziare variabili di istanza
 
 ### Motivazioni:
-- si evita lo shadowing
-- si favorisce la leggibilità del codice
+>- Evita lo shadowing
+>- Favorisce la leggibilità del codice

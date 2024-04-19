@@ -104,8 +104,22 @@ Principio di Sostituzione (Faro nello studio della ereditarietà).
 
 Si può solamente allargare la visibilità, ma non si può togliere scendendo giù la gerarchia dei tipi.
 
-pag 25
+# Part 2 pag 25
+## Gerarchie di Classi
 
+In Java una classe può essere estesa da molte classi, ma ogni classe estende sempre una ed una sola classe
+
+***Non ci può essere «ereditarietà multipla» delle implementazioni***
+
+> - Un'unica radice: Object
+> - Ogni classe* ha una e una sola superclasse
+> - Ogni classe può avere zero o più sottoclassi
+
+#### Linearizzazione della derivazione delle classi (Non Java)
+
+> Java si adotta una scelta molto conservativa:
+> - una classe può implementare tante interfacce
+> - ma può estendere sempre e solo una unica superclasse
 
 ```java
 ```

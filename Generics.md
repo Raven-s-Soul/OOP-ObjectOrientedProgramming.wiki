@@ -140,3 +140,5 @@ In sostanza una tecnica di conversione automatica di tipi primitivi nei corrispo
 - float   → int
 - int     → Integer
 - Integer → int
+
+### Attenzione allo Zucchero (Sintattico)

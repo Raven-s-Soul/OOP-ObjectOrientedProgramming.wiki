@@ -120,3 +120,23 @@ public class Esempio<T, S> {...}
 >- float → Float
 >- char → Character
 >- boolean → Boolean
+
+```java
+int i = 18;
+Integer iwrap = new Integer(i);
+...
+int value = iwrap.intValue();
+```
+
+### Metodi più frequentemente usati:
+- metodi `xxxValue()`
+- metodi `valueOf()` e `parseXxx()`
+- metodo `equals()`
+
+## Boxing/Unboxing
+In sostanza una tecnica di conversione automatica di tipi primitivi nei corrispondenti oggetti di un tipo wrapper e viceversa
+
+- int     → float
+- float   → int
+- int     → Integer
+- Integer → int

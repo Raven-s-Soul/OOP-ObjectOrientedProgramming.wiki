@@ -147,10 +147,3 @@ La scelta dei corretti tipi da definire in un programma è un delicato esercizio
 
 #### Esercizio
 Consiglio usare poliformismo.
-
-```java
-```
-```java
-```
-```java
-```

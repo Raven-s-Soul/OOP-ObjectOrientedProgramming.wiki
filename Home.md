@@ -27,7 +27,8 @@
 - ~~[12/04]~~ [19/04] Quiz in itinere
    - [Estensione Protected](./Estensione-Protected) (POO-13) 
 - [22/04] [Esercizio: Overriding for Overloading](./Esercizio:-Overriding-for-Overloading) (POO-13)
-   - [Generics](./Generics) (POO-14) 
+   - [Generics](./Generics) (POO-14)
+- [29/04] Non a lezione
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

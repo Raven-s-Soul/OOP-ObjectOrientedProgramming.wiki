@@ -29,6 +29,8 @@
 - [22/04] [Esercizio: Overriding for Overloading](./Esercizio:-Overriding-for-Overloading) (POO-13)
    - [Generics](./Generics) (POO-14)
 - [29/04] Non a lezione
+- [03/05] Non a lezione
+- [06/05] Non a lezione
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

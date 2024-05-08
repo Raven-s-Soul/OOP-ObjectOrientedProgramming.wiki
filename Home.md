@@ -31,7 +31,7 @@
 - [29/04] Non a lezione
 - [03/05] Non a lezione
 - [06/05] Non a lezione
-- [08/05] [Esercitazione liste e set](./Esercitazione‐08-05)
+- [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

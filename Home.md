@@ -3,7 +3,7 @@
 - *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
 - *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
 ## Indice
-- [11/03] [Introduzione a Java](./What-is-Java%3F) (POO-01)
+- [11/03] [Introduzione a Java](./What-is-Java) (POO-01)
    - [Installazione](./Installazione)
    - [Compilare](./Compilare)
 - [15/03] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
@@ -20,13 +20,13 @@
 - ***// End TODO***
 - [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
 - [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
-- [15/04] [Polimorfismo: Studio di caso](./Polimorfismo:-Studio-di-caso) (POO-11)
+- [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
    - [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
 - [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
    - [Estensione Protected](./Estensione-Protected) (POO-13)
 - ~~[12/04]~~ [19/04] Quiz in itinere
    - [Estensione Protected](./Estensione-Protected) (POO-13) 
-- [22/04] [Esercizio: Overriding for Overloading](./Esercizio:-Overriding-for-Overloading) (POO-13)
+- [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
    - [Generics](./Generics) (POO-14)
 - [29/04] Non a lezione
 - [03/05] Non a lezione

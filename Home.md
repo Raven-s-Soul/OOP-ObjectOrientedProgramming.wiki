@@ -33,6 +33,8 @@
 - [06/05] Non a lezione
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
    - [Collezioni Mappe Generiche](./) (POO-17)
+- [10/05] Esercitazione Homework 3 DiaDia
+
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

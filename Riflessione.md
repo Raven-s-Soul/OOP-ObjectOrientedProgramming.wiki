@@ -79,4 +79,7 @@ public interface FabbricaDiComandi {
 }
 ```
 
+## Equivalenza tra oggetti di una gerarchia
+TODO
+
 es DiaDia

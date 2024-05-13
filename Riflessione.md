@@ -72,8 +72,11 @@ Unchecked Cast Warning - TODO
 (3) Caricamento dell’oggetto Class con Class.forName()
 
 (4) Instanziamo un oggetto di tale classe con newInstance()
+
 ```java
 public interface FabbricaDiComandi {
     public Comando costruisciComando(String istruzione) throws Exception;
 }
 ```
+
+es DiaDia

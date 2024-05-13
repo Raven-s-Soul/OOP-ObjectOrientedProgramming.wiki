@@ -78,8 +78,8 @@ public interface FabbricaDiComandi {
     public Comando costruisciComando(String istruzione) throws Exception;
 }
 ```
+es DiaDia
 
 ## Equivalenza tra oggetti di una gerarchia
 TODO
 
-es DiaDia

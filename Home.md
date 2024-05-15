@@ -17,7 +17,6 @@
 - [5/04] [Testing](./Testing) (POO-08)
 - [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
 - [10/04] Esercitazione - Non a lezione
-- ***// End TODO***
 - [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
 - [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
 - [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)

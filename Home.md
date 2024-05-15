@@ -35,6 +35,7 @@
    - [Collezioni Mappe Generiche](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
 - [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
+- [15/05] Esercizio Riflessione (POO-18)
 - [17/05] Quiz in itinere
 - [19/05] Homework 3
 

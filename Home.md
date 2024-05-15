@@ -16,7 +16,7 @@
    - DiaDia (1)
 - [5/04] [Testing](./Testing) (POO-08)
 - [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
-- [10/04] Non a lezione
+- [10/04] Esercitazione - Non a lezione
 - ***// End TODO***
 - [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
 - [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
@@ -28,11 +28,11 @@
    - [Estensione Protected](./Estensione-Protected) (POO-13) 
 - [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
    - [Generics](./Generics) (POO-14)
-- [29/04] Non a lezione
-- [03/05] Non a lezione
-- [06/05] Non a lezione
+- [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
+- [03/05] Java Collection Framework: List - Ordinamento
+- [06/05] Java Collection Framework: Set
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
-   - [Collezioni Mappe Generiche](./Collezioni-Mappe-Generiche) (POO-17)
+   - [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
 - [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
 - [15/05] Esercizio Riflessione (POO-18)

@@ -25,7 +25,7 @@ La gestione del caso anomalo:
 ```java
 try{
    ... // Code Here
-}catch(Exception E){
+}catch(ExceptionType E){
 System.out.println("Errore: " + E);
 }
 ```

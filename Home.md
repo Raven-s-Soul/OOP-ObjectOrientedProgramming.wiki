@@ -38,7 +38,8 @@
 - [17/05] Quiz in itinere
    - [Eccezioni](./Eccezioni) (POO-19)
 - [19/05] Homework 3
-
+-
+- [27/05] IO Stream (POO-23) // No Appunti
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

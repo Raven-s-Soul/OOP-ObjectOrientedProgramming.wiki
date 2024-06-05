@@ -40,6 +40,8 @@
 - [19/05] Homework 3
 -
 - [27/05] IO Stream (POO-23) // No Appunti
+-
+- [05/06] [Threads](./Threads) (POO-24)
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

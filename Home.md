@@ -23,7 +23,7 @@
    - [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
 - [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
    - [Estensione Protected](./Estensione-Protected) (POO-13)
-- ~~[12/04]~~ [19/04] Quiz in itinere
+- ~~[12/04]~~ [19/04] 1° Prova in Itinere PI1 in presenza (Percorso HQ 2023-2024)
    - [Estensione Protected](./Estensione-Protected) (POO-13) 
 - [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
    - [Generics](./Generics) (POO-14)
@@ -35,7 +35,7 @@
 - [10/05] Esercitazione Homework 3 DiaDia
 - [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
 - [15/05] Esercizio Riflessione (POO-18)
-- [17/05] Quiz in itinere
+- [17/05] 2° Prova in itinere PI2 in Presenza (Percorso HQ 2023-2024)
    - [Eccezioni](./Eccezioni) (POO-19)
 - [19/05] Homework 3
 - [20/05] Classi Astratte e Tipi Enumerativi

@@ -38,10 +38,18 @@
 - [17/05] Quiz in itinere
    - [Eccezioni](./Eccezioni) (POO-19)
 - [19/05] Homework 3
--
-- [27/05] IO Stream (POO-23) // No Appunti
--
-- [05/06] [Threads](./Threads) (POO-24)
+- [20/05] Classi Astratte e Tipi Enumerativi
+- [22/05] Esercitazione - ( Battlefield )
+- [25/05] Classi Nidificate 
+- [27/05] IO Stream (POO-23)
+- [29/05] Esercitazione - (Ant - Prima parte)
+- [31/05] Esercitazione - (Ant - Seconda parte)
+- [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
+- [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
+- [07/06] Java Record - Tipi Sealed
+- [12/06] Termine ultimo per la consegna di HW4
+- [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
+- [03/07] Appello - A.A. 2023-2024
 
 ## Small things
 Auto form Ctrl+A->Ctrl+I 

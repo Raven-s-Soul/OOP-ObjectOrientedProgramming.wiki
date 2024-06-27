@@ -10,10 +10,10 @@
 - [18/03] [Oggetti e Riferimento](./Oggetti-e-Riferimento) (POO-03)
 - [25/03] [Gestione Memoria](./Gestione-Memoria) (POO-04)
 - [27/03] [Costruttori String & Array](./Costruttori-String-&-Array) (POO-05)
-- ***// Start TODO***
 - [3/04] [Java Base Libraries & documentazione-package](./Base-Libraries) (POO-06)
    - [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
    - DiaDia (1)
+- ***// Start TODO***
 - [5/04] [Testing](./Testing) (POO-08)
 - [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
 - [10/04] Esercitazione - Non a lezione

@@ -108,8 +108,8 @@ import java.util.Scanner;
 Scanner s = new Scanner(input);
 ```
 
-- È bene organizzare il proprio codice organizzando le classi in package
-- Le classi che appartengono ad un package devono dichiarare la propria appartenenza al package tramite la dichiarazione
+>- È bene organizzare il proprio codice organizzando le classi in package
+>- Le classi che appartengono ad un package devono dichiarare la propria appartenenza al package tramite la dichiarazione
 ```java
 package nome-package;
 ```
@@ -139,14 +139,13 @@ public class Stanza {
 ```java
 it.uniroma3.diadia
 ```
-
-devono essere memorizzate nella cartella
+>devono essere memorizzate nella cartella
 ```java
 it/uniroma3/diadia
 ```
 
 ### IDE si occupa di tutto nel compilare.
-Implementazione sul compilare tramite non IDE non inclusa nei appunti attuali.
+>Implementazione sul compilare tramite non IDE non inclusa nei appunti attuali.
 
 # Ricapitolazione
 >- Java offre un insieme estremamente vasto e ricco di librerie

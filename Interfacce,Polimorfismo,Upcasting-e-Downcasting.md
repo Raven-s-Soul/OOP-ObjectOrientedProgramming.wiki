@@ -23,29 +23,29 @@ public class Musicista {
   }
 }
 ```
-- Il metodo suona(Strumento s) prende come parametro un riferimento ad un oggetto il cui tipo è Strumento
-- Nel corpo del metodo è possibile invocare su s tutti i metodi offerti dal tipo Strumento
-- intuiamo che Strumento offre il metodo public void produciSuono()
+>- Il metodo suona(Strumento s) prende come parametro un riferimento ad un oggetto il cui tipo è Strumento
+>- Nel corpo del metodo è possibile invocare su s tutti i metodi offerti dal tipo Strumento
+>- intuiamo che Strumento offre il metodo public void produciSuono()
 
 
 ## Java Interface
-Una interface specifica un tipo in termini dei servizi, ovvero dei metodi, che questi può offrire.
-- non specifica i dettagli implementativi dei vari servizi, specifica solamente in che modo i servizi possono essere invocati (nome, parametri, tipo restituito)
+>Una interface specifica un tipo in termini dei servizi, ovvero dei metodi, che questi può offrire.
+>- non specifica i dettagli implementativi dei vari servizi, specifica solamente in che modo i servizi possono essere invocati (nome, parametri, tipo restituito)
 
 ```java
 public interface Strumento {
   public void produciSuono();
 }
 ```
-- L'interface Strumento definisce il tipo di oggetti che possono offrire il metodo produciSuono().
-
-- In una interface non c'è nessun dettaglio relativo alla implementazione
-   - Niente variabili
-   - Niente costruttori
-   - Niente corpo dei metodi
-   - Le interface non si possono istanziare
-   - Ma una classe può implementare una (o più) interface
-   - Una classe che implementa una interface garantisce che le sue istanze rispettino il tipo 11 specificato nella interface
+>- L'interface Strumento definisce il tipo di oggetti che possono offrire il metodo produciSuono().
+>
+>- In una interface non c'è nessun dettaglio relativo alla implementazione
+>   - Niente variabili
+>   - Niente costruttori
+>   - Niente corpo dei metodi
+>   - Le interface non si possono istanziare
+>   - Ma una classe può implementare una (o più) interface
+>   - Una classe che implementa una interface garantisce che le sue istanze rispettino il tipo 11 specificato nella interface
 
 ```java
 public class Tamburo implements Strumento {
@@ -54,15 +54,15 @@ public class Tamburo implements Strumento {
   }
 }
 ```
-*implements* serve a specificare che la classe Tamburo implementa l'interfaccia Strumento
-- Tamburo sono in grado di offrire i metodi del tipo Strumento
+>`implements` serve a specificare che la classe Tamburo implementa l'interfaccia Strumento
+>- Tamburo sono in grado di offrire i metodi del tipo Strumento
 
 ## Tipi, Sottotipi & Supertipi
-- interface definisce un tipo
+>- interface definisce un tipo
 
-Se la classe C implementa una interface I diciamo che:
-- C è un sottotipo di I
-- I è un supertipo di C
+>Se la classe C implementa una interface I diciamo che:
+>- C è un sottotipo di I
+>- I è un supertipo di C
 
 ### Esempio
 > - Tamburo è un sottotipo di Strumento
@@ -75,7 +75,7 @@ public void suona(Strumento s){
   s.produciSuono();
 }
 ```
-- possiamo passargli anche un riferimento ad un oggetto istanza di una qualunque classe che implementi l'interfaccia Strumento
+Possiamo passargli anche un riferimento ad un oggetto istanza di una qualunque classe che implementi l'interfaccia Strumento
 
 ### Esempio
 ```java
@@ -100,7 +100,7 @@ c = new Chitarra();
 s = c;
 // assegnato il riferimento all'oggetto c alla variabile s
 ```
-- Lecito perchè l'oggetto c è istanza della classe Chitarra che implementa il supertipo Strumento.
+Lecito perchè l'oggetto c è istanza della classe Chitarra che implementa il supertipo Strumento.
 
 ## Polimorfismo e late binding
 
@@ -119,25 +119,25 @@ public class Musicista {
 }
 ```
 
-- Cosa succede a tempo di esecuzione, quando al parametro s è legato un oggetto?
-- Ma il codice da eseguire non è noto se non a tempo di esecuzione
+>- Cosa succede a tempo di esecuzione, quando al parametro s è legato un oggetto?
+>- Ma il codice da eseguire non è noto se non a tempo di esecuzione
+>
+>***collegamento tra segnatura e corpo del codice da eseguire per produciSuono() viene stabilito solo a tempo di esecuzione ( late binding )***
+>
+>comportamento polimorfo del parametro formale Strumento s
 
-***collegamento tra segnatura e corpo del codice da eseguire per produciSuono() viene stabilito solo a tempo di esecuzione ( late binding )***
-
-comportamento polimorfo del parametro formale Strumento s
-
-//TODO Better explaing
+***Aka. in runtime viene usato il tipo dinamico per la definizione dell interfaccia.***
 
 ## Tipo statico e tipo dinamico
 
 ```java
 Strumento s = new Chitarra();
 ```
-- È lecita, per il principio di sostituzione
-- Qual è il tipo della variabile s?
-- Dobbiamo distinguere tra:
-   - Tipo statico
-   - Tipo dinamico
+>- È lecita, per il principio di sostituzione
+>- Qual è il tipo della variabile s?
+>- Dobbiamo distinguere tra:
+>   - Tipo statico
+>   - Tipo dinamico
 
 >Il tipo statico di s è Strumento
 >- Il tipo statico è determinato a tempo di compilazione
@@ -217,13 +217,9 @@ public class Orario {
   }
 }
 ```
-// TODO Better
+Per ordinare la collezione creiamo una opportuna classe che offre questa funzionalità attraverso il metodo `ordina( Orario[] )`.
 
-Per ordinare la collezione creiamo una opportuna classe che offre questa funzionalità attraverso il metodo ordina(Orario[]).
-
-Scriviamo il codice (usiamo un qualsiasi algoritmo di ordinamento, cfr. corso Fondamenti, ad esempio il «selection sort»)
-- vedi classe OrdinatoreOrari
-
+Un qualsiasi algoritmo di ordinamento, esempio il «selection sort»
 ```java
 public class OrdinatoreOrari {
 
@@ -242,11 +238,11 @@ public class OrdinatoreOrari {
   }
 }
 ```
-Affinché gli oggetti dell'array possano essere ordinati, l'unica proprietà che questi oggetti devono avere è quella di possedere un metodo minoreDi(Orario).
-
-In altri termini l'ordinamento funziona su oggetti che sappiano interpretare il ruolo di «essere confrontati»
-
-Creiamo l'interface Comparabile: gli oggetti delle classi che la implementano sono in grado di essere confrontati tramite il metodo minoreDi(Comparabile)
+>Affinché gli oggetti dell'array possano essere ordinati, l'unica proprietà che questi oggetti devono avere è quella di possedere un metodo minoreDi(Orario).
+>
+>In altri termini l'ordinamento funziona su oggetti che sappiano interpretare il ruolo di «essere confrontati»
+>
+>Creiamo l'interface Comparabile: gli oggetti delle classi che la implementano sono in grado di essere confrontati tramite il metodo minoreDi(Comparabile)
 
 ```java
 public interface Comparabile {
@@ -262,7 +258,7 @@ public class Ordinatore {
     for (int ord=0; ord<lista.length-1; ord++){
       imin = ord;
       for (int i=ord+1; i<lista.length; i++)
-        if (lista[i].minoreDi(lista[imin])){
+        if (lista[i].minoreDi(lista[imin])){  // A.minoreDi(B)
           Comparabile temp=lista[i];
           lista[i]=lista[imin];
           lista[imin]=temp;
@@ -290,36 +286,22 @@ public boolean minoreDi(Comparabile c) {
 }
 ```
 
-Per rispettare l'interface Comparabile il
-metodo minoreDi() deve prendere come
-parametro un oggetto Comparabile
+>Per rispettare l'interface Comparabile il metodo minoreDi() deve prendere come parametro un oggetto Comparabile
+>- public boolean minoreDi(Comparabile c)
+>- Quando però scriviamo il codice, dobbiamo poter usare i metodi specifici della classe Orario (altrimenti non potremmo implementare il metodo!)
+>- Il compilatore non ce lo permette: il tipo statico del parametro è Comparabile
 
-public boolean minoreDi(Comparabile c)
+> [!CAUTION]
+>
+>È necessaria allora una “forzatura” sul tipo del parametro
+>- In particolare forziamo l’utilizzo (a tempo statico ed anche dinamico>>) del sottotipo
+>- Questa operazione viene chiamata downcasting (in opposizione all’upcasting)
 
-• Quando però scriviamo il codice, dobbiamo
-poter usare i metodi specifici della classe
-Orario (altrimenti non potremmo
-implementare il metodo!)
-• Il compilatore non ce lo permette: il tipo
-statico del parametro è Comparabile
-
-È necessaria allora una “forzatura” sul tipo
-del parametro
-• In particolare forziamo l’utilizzo (a tempo
-statico ed anche dinamico>>) del sottotipo
-• Questa operazione viene chiamata
-downcasting (in opposizione all’upcasting)
-
-Quando si opera il downcasting:
-• Informiamo il compilatore che vogliamo
-“forzarlo” ad usare un certo tipo statico
-• Lo stesso introduce (a tempo statico, durante la
-compilazione) nel codice oggetto un controllo
-da eseguirsi a tempo dinamico, durante
-l’esecuzione: la macchina virtuale verifica che
-l'operazione sia lecita e possibile
-• Ovvero verifica che l'oggetto sia di un tipo dinamico
-effettivamente sottotipo del tipo statico forzato
-• In caso contrario il programma abortisce
-sollevando una eccezione di tipo
-java.lang.ClassCastException
+> [!CAUTION]
+>Quando si opera il downcasting:
+>- Informiamo il compilatore che vogliamo “forzarlo” ad usare un certo tipo statico
+>- Lo stesso introduce (a tempo statico, durante la compilazione) nel codice oggetto un controllo da eseguirsi a tempo dinamico, durante
+>l’esecuzione: la macchina virtuale verifica che l'operazione sia lecita e possibile
+>- Ovvero verifica che l'oggetto sia di un tipo dinamico effettivamente sottotipo del tipo statico forzato
+>- In caso contrario il programma abortisce sollevando una eccezione di tipo
+>**java.lang.ClassCastException**

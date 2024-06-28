@@ -1,5 +1,4 @@
-## Studio di Caso
-### La qualità del codice rimane bassa
+### *La qualità del codice rimane bassa*
 > [!NOTE]
 >Esempio In `DiaDia`:
 >- Per introdurre un nuovo comando dobbiamo:
@@ -7,7 +6,7 @@
 >- aggiungere un metodo nella classe DiaDia
 >- modificare il metodo processaIstruzione(String)
 >> 
->>- Ma proviamo a ragionare in termini di responsabilità ed a "pensare in avanti"
+>> Ma proviamo a ragionare in termini di responsabilità ed a "pensare in avanti"
 >> 
 >> Ragionevole supporre che in futuro nel nostro gioco possano essere introdotti nuovi comandi
 >>
@@ -21,11 +20,11 @@
 ```java
 public void esegui(Partita partita)
 ```
->- Tutti i comandi del gioco saranno realizzati da oggetti istanze di classi che implementano l'interface Comando:
+> - Tutti i comandi del gioco saranno realizzati da oggetti istanze di classi che implementano l'interface Comando:
 >   - l'implementazione del metodo esegui(Partita partita) codifica la semantica del comando specifico
 >
->la classe DiaDia sulla base delle istruzioni lette da tastiera l'implementazione opportuna del comando
->- Al comando istanziato chiederà quindi di eseguire il metodo esegui(Partita partita), senza preoccuparsi di come avverrà l'esecuzione
+> La classe DiaDia sulla base delle istruzioni lette da tastiera l'implementazione opportuna del comando
+> - Al comando istanziato chiederà quindi di eseguire il metodo esegui(Partita partita), senza preoccuparsi di come avverrà l'esecuzione
 
 ```java
 private boolean processaIstruzione(String istruzione) {
@@ -40,10 +39,11 @@ private boolean processaIstruzione(String istruzione) {
   return this.partita.isFinita();
 }
 ```
-- L'oggetto factory (istanza di FabbricaDiComandi) ha la responsabilità di creare un oggetto Comando.
+>- L'oggetto factory (istanza di FabbricaDiComandi) ha la responsabilità di creare un oggetto Comando.
 
-Invochiamo semplicemente il metodo esegui() (che è polimorfo): in sostanza lasciamo al comando la responsabilità di eseguire il comando
-- Spariscono dalla classe tutti i metodi che implementano i comandi.
+Invochiamo semplicemente il metodo `esegui()` (che è polimorfo): in sostanza lasciamo al comando la responsabilità di eseguire il comando
+
+>- Spariscono dalla classe tutti i metodi che implementano i comandi.
 
 ```java
 public interface Comando {
@@ -88,12 +88,12 @@ public void esegui(Partita partita){
 }
 ```
 
-- I comandi possono avere un parametro
-- Come facciamo ad impostarne il valore?
-   - attraverso il costruttore 
-      - Es. ComandoVai(String direzione)
-   - oppure, introducendo (nella interface) un metodo setter
-      - setParametro(String parametro)
+>- I comandi possono avere un parametro
+>- Come facciamo ad impostarne il valore?
+>   - attraverso il costruttore 
+>      - Es. ComandoVai(String direzione)
+>   - oppure, introducendo (nella interface) un metodo setter
+>      - setParametro(String parametro)
 ```java
 public interface Comando {
 

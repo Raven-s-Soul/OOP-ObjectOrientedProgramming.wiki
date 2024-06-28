@@ -27,7 +27,7 @@
 - ~~[12/04]~~ [19/04] 1° Prova in Itinere PI1 in presenza (Percorso HQ 2023-2024)
    - [X] [Estensione Protected](./Estensione-Protected) (POO-13) 
 - [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
-   - [ ] [Generics](./Generics) (POO-14)
+   - [X] [Generics](./Generics) (POO-14)
 - [ ] [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
 - [01/05] [Homework 2](../tree/Homework2) [Release v2.0 (589715-590659)](../releases/tag/v2.0)
 - [ ] [03/05] Java Collection Framework: List - Ordinamento

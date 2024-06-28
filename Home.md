@@ -2,7 +2,9 @@
 >- *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
 >- *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
 >- *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
-## Indice
+
+***
+
 - [X] [11/03] [Introduzione a Java](./What-is-Java) (POO-01)
    - [X] [Installazione](./Installazione)
    - [X] [Compilare](./Compilare)
@@ -18,7 +20,7 @@
 - [10/04] Esercitazione - Non a lezione
 - [12/04] [~~Polimorfismo Esercitazione~~](./Polimorfismo-esercitazione) (POO-10)
 - [X] [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
-- [ ] [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
+- [X] [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
    - [ ] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
 - [ ] [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
    - [ ] [Estensione Protected](./Estensione-Protected) (POO-13)
@@ -51,5 +53,7 @@
 - [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
 - [03/07] Appello - A.A. 2023-2024
 
->### Small things
+***
+
+### Small things
 >Auto form Ctrl+A->Ctrl+I 

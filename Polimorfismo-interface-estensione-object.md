@@ -1,7 +1,7 @@
 ## Sommario
-- Estensione di Interfacce
-- Estensione di Classi
-- La Classe `Object`
+>- Estensione di Interfacce
+>- Estensione di Classi
+>- La Classe `Object`
 
 ## Interface
 Interfaccia che estende una interfaccia nota con nuovi metodi.
@@ -140,7 +140,7 @@ public String toString() {
 }
 ```
 # [17/04] Parte 2 
-- From pag 35
+
 
 ## Come usare il poliformismo tra istanze di sotto classi
 
@@ -196,7 +196,9 @@ public String toString() {
 ```
 - Stampa il nome non piu `Classe@indirizzoDiMemoria`
 
-### Equals
+> [!CAUTION]
+>### Equals
+> `public boolean equals(Object o)`
 ```java
 // public class TestPersona 
 @Test
@@ -213,7 +215,7 @@ public boolean equals(Object o) {
   return this.getNome().equals(that.getNome());
 }
 ```
-Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
-- `@Override` risolve problemi.
+>Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
+>- `@Override` risolve problemi.
 
 #### Dire object è come dire di non sapere il tipo, tipo il (*void) in C.

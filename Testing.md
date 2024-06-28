@@ -95,15 +95,15 @@ java.lang.NullPointerException
 > 2) invocare i metodi degli oggetti
 > 3) controllare che alla fine gli oggetti si trovino nello stato atteso
 
-Automazione dei Test - Skip
+>>>Automazione dei Test - Skip
+>>>
+>>>Automazione Artigianale - Skip
+>>>
+>>>Soluzione Artigianale - Skip
+>>>
+>>>Automazione del Testing - Skip
 
-Automazione Artigianale - Skip
-
-Soluzione Artigianale - Skip
-
-Automazione del Testing - Skip
-
-### Esistono vari strumenti per assistere il programmatore nel testing, ed in particolare nello unit-testing *JUnit*
+### Strumenti per assistere il programmatore, particolare unit-testing *JUnit*
 ```java
 import static org.junit.jupiter.api.Assertions..*;
 import org.junit.jupiter.api.Test;
@@ -131,23 +131,37 @@ public void testMassimoegativi() {
 ...
 }
 ```
+## JUnit: Struttura Classi di Test
+*Convenzioni inutili*
+```java
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+@Test
+public void "test"+"Nome/TipoDelTest"() {
+...
+}
+```
 
-JUnit: Struttura Classi di Test (1)
+## JUnit: Asserzioni
+>- **Vero** = Il quesito chiesto come asserzione è verificato 
+>- **Falso** = ...
 
-JUnit: Struttura Classi di Test (2)
+## JUnit: Metodi assertXYZ()
+>- assertNotNull()
+>- assertTrue()
+>- assertFalse()
+>- assertSame()...
 
-JUnit: Asserzioni
-
-JUnit: Metodi assertXYZ()
-
-JUnit: assertEquals()
+***JUnit: assertEquals()***
 
 ### Le “Tre Fasi” in Pratica
 >
 > 1) mettere un “frammento” del sistema in un stato iniziale noto
-> - il frammento comprende un solo oggetto Sequenza opportunemente popolato di valori (nell’es. si tratta di interi tutti positivi)
-> 2) inviare una serie di sollecitazioni (seq.massimo())
-> 3) controllare tramite asserzioni che si raggiunga lo stato finale atteso (assertEquals(...))
+> 
+> Il frammento comprende un solo oggetto Sequenza opportunemente popolato di valori `nell’es. si tratta di interi tutti positivi`
+> 
+> 2) inviare una serie di sollecitazioni, tipo `seq.massimo()`
+> 3) controllare tramite asserzioni che si raggiunga lo stato finale atteso, `assertEquals(...)`
 
 > [!WARNING]
 > ### Per compilare ed eseguire i test, devono essere presenti le librerie di JUnit nel *classpath*
@@ -187,21 +201,25 @@ public class SequenzaTest {
 }
 ```
 
-#### l’Importanza dei Nomi (Nomi Auto-esplicativi)
-### Qualità dei Test-Case
-Lunghezza ottimale, sarebbe il minimo possibile una linea di codice.
+***l’Importanza dei Nomi (Nomi Auto-esplicativi)***
 
-E’ possibile perseguire questo obiettivo utilizzando alcuni accorgimenti
-- fixtures
-- factory methods
-- minimalità
-
-## Factory Methods
-Fattorizzare il codice di creazione della fixture. (Funzioni di supporto)?
-
-## Minimali
-L’uso di test minimali rende molto più semplice la ricerca degli errori
-- Nulla è più minimale di una sequenza vuota!
+>[!TIP]
+>### Qualità dei Test-Case
+>**Lunghezza ottimale, sarebbe il minimo possibile una linea di codice.**
+>
+>E’ possibile perseguire questo obiettivo utilizzando alcuni accorgimenti
+>- fixtures
+>- factory methods
+>- minimalità
+>
+>
+>## Factory Methods
+> Fattorizzare il codice di creazione della fixture. 
+> - (Funzioni di supporto come `setUp()`)
+>
+>## Minimali
+>L’uso di test minimali rende molto più semplice la ricerca degli errori
+>- Nulla è più minimale di una sequenza vuota!
 ```java
 public class Sequenza {
 ...
@@ -213,28 +231,26 @@ public class Sequenza {
 }
 
 // FIX
-  @Test(expected = java.util.NoSuchElementException.class)
+  @Test  //(expected = java.util.NoSuchElementException.class)
   public void testMassimoDiSequenzaVuota() {
     new Sequenza().massimo();
   }
 ```
 
 ### *“Si nasce minimali, non ci si diventa”*
-- Conviene sempre partire dai test più semplici, perché sono quelli che permetteranno di rimuovere la maggior parte dei bug il minor sforzo possibile
-- E’ poi naturale aumentare, via via, la complessità degli scenari di testing
+>- Conviene sempre partire dai test più semplici, perché sono quelli che permetteranno di rimuovere la maggior parte dei bug il minor sforzo possibile
+>- E’ poi naturale aumentare, via via, la complessità degli scenari di testing
+>
+>- Uno dei più gravi e purtroppo frequenti errori di chi viene introdotto allo unit-testing è aspettare la fine della scrittura di tutto il codice principale per cominciare a scrivere il codice di test
+>
+>Risulta più conveniente scriverli continuativamente, durante o addirittura prima della scrittura del codice principale.
 
-- Uno dei più gravi e purtroppo frequenti errori di chi viene introdotto allo unit-testing è aspettare la fine della scrittura di tutto il codice principale per cominciare a scrivere il codice di test
-
-E’ la scelta peggiore! si massimizzano i costi di scrittura dei test e si minimizzano i benefici.
-
-Risulta più conveniente scriverli continuativamente, durante o addirittura prima della scrittura del codice principale.
-
-Testing Continuo - Skip
-
-Testing - Punto di Vista di un Programmatore-Utilizzatore (3) - Skip
-
-Test Driven Development - Skip
-
-Sviluppo Guidato dai Test - Skip
-
-Motivazioni del Testing: Conclusioni - Skip
+>>>Testing Continuo - Skip
+>>>
+>>>Testing - Punto di Vista di un Programmatore-Utilizzatore (3) - Skip
+>>>
+>>>Test Driven Development - Skip
+>>>
+>>>Sviluppo Guidato dai Test - Skip
+>>>
+>>>Motivazioni del Testing: Conclusioni - Skip

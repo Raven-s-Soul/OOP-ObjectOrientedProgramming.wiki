@@ -145,5 +145,5 @@ La scelta dei corretti tipi da definire in un programma è un delicato esercizio
 >   - Non sono direttamente connessi tranne che per [CharSequence](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/CharSequence.html)
 >
 
-#### [Esercizio](./Esercizio:-Overriding-for-Overloading)
+#### [Esercizio](./Esercizio-Overriding-for-Overloading)
 Consiglio usare poliformismo

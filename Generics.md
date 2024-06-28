@@ -142,3 +142,62 @@ In sostanza una tecnica di conversione automatica di tipi primitivi nei corrispo
 - Integer → int
 
 ### Attenzione allo Zucchero (Sintattico)
+
+## Upper-Bounded
+Significa: un riferimento ad un oggetto (qui usato come parametro di un metodo) del tipo generico Coppia istanziato sullo stesso tipo T, o su un suo sottotipo, su cui è istanziata la coppia/oggetto corrente Coppia<T>.
+```java
+public class Coppia<T> {
+  ...
+  public void copyAll(Coppia<? extends T> c)
+  ...
+}
+```
+***un riferimento ad un oggetto Coppia istanziato su `T` o su un qualsiasi supertipo di `T`***
+```java
+Coppia<? super T>
+```
+
+## Metodi Statici Generici
+```java
+// prende come parametro una coppia e ne inverte gli elementi
+// (il primo elemento diventa il secondo e viceversa)
+public static <T> void reverse(Coppia<T> c) {
+  T tmp = c.getPrimo();
+  c.setPrimo(c.getSecondo());
+  c.setSecondo(tmp);
+}
+
+// prende due parametri: una coppia ed un elemento; riempie
+// entrambi gli elementi della coppia con l'elemento ricevuto
+static <T> void fill(Coppia<? super T> coppia, T elemento){
+  coppia.setPrimo(elemento);
+  coppia.setSecondo(elemento);
+}
+
+// Non confonderlo con copyAll()
+static <T> void copy(Coppia<? super T> dest, Coppia<? extends T> src) {
+   dest.setPrimo(src.getPrimo());
+   dest.setSecondo(src.getSecondo());
+}
+```
+
+### La Regola Mnemonica PECS
+Semplice regola per ricordare il tipo dei parametri formali nelle segnature di collezioni
+- `P`roducer `E`xtends `C`onsumer `S`uper
+
+1) Utilizzare <? extends T> per i parametri di collezioni che “producono” elementi
+2) Utilizzare <? super T> per i parametri di collezioni che “consumano” elementi
+
+```java
+static <T> void fill(List<? "super" T> list, T obj)
+static <T> boolean addAll(Collection<? "super" T> c, T... elements)
+static <T> void copy(List<? "super" T> dest, List<? "extends" T> src)
+
+static void reverse(List<?> list) 
+// <?> Preferibile quando non è strettamente 
+// necessario dare un nome al tipo formale
+```
+***
+[Oracle Generics Tutorial](https://www.oracle.com/technetwork/java/javase/generics-tutorial-159168.pdf)
+
+[Angelika Langer Java Generics](http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html)

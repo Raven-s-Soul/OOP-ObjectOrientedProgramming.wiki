@@ -15,39 +15,39 @@
    - [X] DiaDia (1)
 - [X] [5/04] [Testing](./Testing) (POO-08)
 - [X] [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
-- [ ] [10/04] Esercitazione - Non a lezione
-- [ ] [12/04] [~~Polimorfismo Esercitazione~~](./Polimorfismo-esercitazione) (POO-10)
+- [10/04] Esercitazione - Non a lezione
+- [12/04] [~~Polimorfismo Esercitazione~~](./Polimorfismo-esercitazione) (POO-10)
 - [X] [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
-- ***// Start TODO***
-- [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
-   - [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
-- [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
-   - [Estensione Protected](./Estensione-Protected) (POO-13)
+- [ ] [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
+   - [ ] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
+- [ ] [17/04] [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)
+   - [ ] [Estensione Protected](./Estensione-Protected) (POO-13)
 - ~~[12/04]~~ [19/04] 1° Prova in Itinere PI1 in presenza (Percorso HQ 2023-2024)
-   - [Estensione Protected](./Estensione-Protected) (POO-13) 
-- [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
-   - [Generics](./Generics) (POO-14)
-- [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
-- [03/05] Java Collection Framework: List - Ordinamento
-- [06/05] Java Collection Framework: Set
+   - [ ] [Estensione Protected](./Estensione-Protected) (POO-13) 
+- [ ] [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
+   - [ ] [Generics](./Generics) (POO-14)
+- [ ] [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
+- [X] [01/05] [Homework 2](../tree/Homework2) [Release v2.0 (589715-590659)](../releases/tag/v2.0)
+- [ ] [03/05] Java Collection Framework: List - Ordinamento
+- [ ] [06/05] Java Collection Framework: Set
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
-   - [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
+   - [ ] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
-- [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
-- [15/05] Esercizio Riflessione (POO-18)
+- [ ] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
+- [ ] [15/05] Esercizio Riflessione (POO-18)
 - [17/05] 2° Prova in itinere PI2 in Presenza (Percorso HQ 2023-2024)
-   - [Eccezioni](./Eccezioni) (POO-19)
-- [19/05] Homework 3
-- [20/05] Classi Astratte e Tipi Enumerativi
+   - [ ] [Eccezioni](./Eccezioni) (POO-19)
+- [X] [19/05] [Homework 3](../tree/Homework3) [Release v3.0 (589715-590659)](../releases/tag/v3.0)
+- [ ] [20/05] Classi Astratte e Tipi Enumerativi
 - [22/05] Esercitazione - ( Battlefield )
-- [25/05] Classi Nidificate 
-- [27/05] IO Stream (POO-23)
+- [ ] [25/05] Classi Nidificate 
+- [ ] [27/05] IO Stream (POO-23)
 - [29/05] Esercitazione - (Ant - Prima parte)
 - [31/05] Esercitazione - (Ant - Seconda parte)
-- [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
-- [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
-- [07/06] Java Record - Tipi Sealed
-- [12/06] Termine ultimo per la consegna di HW4
+- [ ] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
+- [ ] [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
+- [ ] [07/06] Java Record - Tipi Sealed
+- [ ] [12/06] Termine ultimo per la consegna di HW4
 - [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
 - [03/07] Appello - A.A. 2023-2024
 

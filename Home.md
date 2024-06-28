@@ -30,8 +30,8 @@
    - [X] [Generics](./Generics) (POO-14)
 - [ ] [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
 - [01/05] [Homework 2](../tree/Homework2) [Release v2.0 (589715-590659)](../releases/tag/v2.0)
-- [ ] [03/05] Java Collection Framework: List - Ordinamento
-- [ ] [06/05] Java Collection Framework: Set
+- [ ] [03/05] [Java Collection Framework: List - Ordinamento](./Collezioni-Framework-Introduzione) (POO-15)
+- [ ] [06/05] [Java Collection Framework: Set](./Collezioni-Insiemi-Generici) (POO-16)
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
    - [ ] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia

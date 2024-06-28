@@ -215,7 +215,7 @@ public boolean equals(Object o) {
   return this.getNome().equals(that.getNome());
 }
 ```
->Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
->- `@Override` risolve problemi.
+Utilizzare sempre l'annotazione @Override per ribadire al compilatore che si sta eseguendo una sovrascrittura
+- `@Override` risolve problemi.
 
 #### Dire object è come dire di non sapere il tipo, tipo il (*void) in C.

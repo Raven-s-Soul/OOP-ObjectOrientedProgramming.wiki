@@ -1,7 +1,7 @@
 ## Welcome to the OOP-ObjectOrientedProgramming wiki!
-- *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
-- *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
-- *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
+>- *Gli appunti della wiki sono stati scritti seguendo le lezioni/pdf ed esperienza pregressa.*
+>- *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
+>- *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
 ## Indice
 - [11/03] [Introduzione a Java](./What-is-Java) (POO-01)
    - [Installazione](./Installazione)
@@ -51,6 +51,5 @@
 - [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
 - [03/07] Appello - A.A. 2023-2024
 
-## Small things
-Auto form Ctrl+A->Ctrl+I 
-- [Links utili](./Riferimenti-utili)
+>### Small things
+>Auto form Ctrl+A->Ctrl+I 

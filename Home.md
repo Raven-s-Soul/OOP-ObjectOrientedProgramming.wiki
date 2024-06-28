@@ -26,7 +26,7 @@
    - [X] [Estensione Protected](./Estensione-Protected) (POO-13)
 - ~~[12/04]~~ [19/04] 1° Prova in Itinere PI1 in presenza (Percorso HQ 2023-2024)
    - [X] [Estensione Protected](./Estensione-Protected) (POO-13) 
-- [X] [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
+- [22/04] [Esercizio: Overriding for Overloading](./Esercizio-Overriding-for-Overloading) (POO-13)
    - [ ] [Generics](./Generics) (POO-14)
 - [ ] [29/04] [Java Collection Framework: Introduzione](./Collezioni-Framework-Introduzione) (POO-15)
 - [01/05] [Homework 2](../tree/Homework2) [Release v2.0 (589715-590659)](../releases/tag/v2.0)
@@ -36,7 +36,7 @@
    - [ ] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
 - [ ] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
-- [ ] [15/05] Esercizio Riflessione (POO-18)
+- [15/05] Esercizio Riflessione (POO-18)
 - [17/05] 2° Prova in itinere PI2 in Presenza (Percorso HQ 2023-2024)
    - [ ] [Eccezioni](./Eccezioni) (POO-19)
 - [19/05] [Homework 3](../tree/Homework3) [Release v3.0 (589715-590659)](../releases/tag/v3.0)

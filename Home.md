@@ -3,21 +3,21 @@
 >- *In alcun modo non possiede i diritti o altro sui appunti, poichè in parte rielaborazioni del materiale offerto dal/i prof.*
 >- *Passa al [sito del corso](https://sites.google.com/view/rm3-poo/home) e nella [Java Docs](https://docs.oracle.com/en/java/javase/21/docs/api/index.html).*
 ## Indice
-- [11/03] [Introduzione a Java](./What-is-Java) (POO-01)
-   - [Installazione](./Installazione)
-   - [Compilare](./Compilare)
-- [15/03] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
-- [18/03] [Oggetti e Riferimento](./Oggetti-e-Riferimento) (POO-03)
-- [25/03] [Gestione Memoria](./Gestione-Memoria) (POO-04)
-- [27/03] [Costruttori String & Array](./Costruttori-String-&-Array) (POO-05)
-- [3/04] [Java Base Libraries & documentazione-package](./Base-Libraries) (POO-06)
-   - [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
-   - DiaDia (1)
-- [5/04] [Testing](./Testing) (POO-08)
-- [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
-- [10/04] Esercitazione - Non a lezione
-- [12/04] [Polimorfismo Esercitazione](./Polimorfismo-esercitazione) (POO-10)
-- [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
+- [X] [11/03] [Introduzione a Java](./What-is-Java) (POO-01)
+   - [X] [Installazione](./Installazione)
+   - [X] [Compilare](./Compilare)
+- [X] [15/03] [Paradigma a Oggetti](./Il-Paradigma-Orientato-agli-Oggetti) (POO-02)
+- [X] [18/03] [Oggetti e Riferimento](./Oggetti-e-Riferimento) (POO-03)
+- [X] [25/03] [Gestione Memoria](./Gestione-Memoria) (POO-04)
+- [X] [27/03] [Costruttori String & Array](./Costruttori-String-&-Array) (POO-05)
+- [X] [3/04] [Java Base Libraries & documentazione-package](./Base-Libraries) (POO-06)
+   - [X] [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
+   - [X] DiaDia (1)
+- [X] [5/04] [Testing](./Testing) (POO-08)
+- [X] [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
+- [ ] [10/04] Esercitazione - Non a lezione
+- [ ] [12/04] [~~Polimorfismo Esercitazione~~](./Polimorfismo-esercitazione) (POO-10)
+- [X] [14/04] [Homework 1](../tree/Homework1-589715-590659) [Release v1.0 (589715-590659)](../releases/tag/v1.0)
 - ***// Start TODO***
 - [15/04] [Polimorfismo: Studio di caso](./Polimorfismo-Studio-di-caso) (POO-11)
    - [Polimorfismo interface estensione object](./Polimorfismo-interface-estensione-object) (POO-12)

@@ -12,7 +12,7 @@
 - [X] [27/03] [Costruttori String & Array](./Costruttori-String-&-Array) (POO-05)
 - [X] [3/04] [Java Base Libraries & documentazione-package](./Base-Libraries) (POO-06)
    - [X] [Coesione, Accoppiamento, Refactory](./Coesione-Accoppiamento) (POO-07)
-   - [X] DiaDia (1)
+   - DiaDia (1)
 - [X] [5/04] [Testing](./Testing) (POO-08)
 - [X] [8/04] [Interfacce, Polimorfismo, Upcasting e Downcasting](./Interfacce,Polimorfismo,Upcasting-e-Downcasting) (POO-09)
 - [10/04] Esercitazione - Non a lezione

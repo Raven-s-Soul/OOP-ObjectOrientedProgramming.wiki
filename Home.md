@@ -33,7 +33,7 @@
 - [X] [03/05] [Java Collection Framework: List - Ordinamento](./Collezioni-Framework-Introduzione) (POO-15)
 - [X] [06/05] [Java Collection Framework: Set](./Collezioni-Insiemi-Generici) (POO-16)
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
-   - [ ] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
+   - [X] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
 - [ ] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
 - [15/05] Esercizio Riflessione (POO-18)

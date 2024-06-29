@@ -135,9 +135,45 @@ for(Attrezzo a : this.attrezzi){ // Oppure
 > Quando il numero di elementi è prossimo alla capacità dell'array, viene istanziato un nuovo array di dimensione maggiore
 >>    - la dimensione è abbastanza stabile
 >>    - è necessario un accesso indicizzato
->
+> Costruttori:
+```java
+ArrayList<E>() // initial capacity of ten
+ArrayList(Collection<? extends E> c) 
+// Crea e inserisce gli elementi della collezione
+ArrayList<E>(int initialCapacity) // initial capacity of ?
+```
+
+>[!NOTE]
 > `LinkedList<E>` (lista concatenata)
 >
 >>   - la dimensione può variare anche significativamente
 >>   - gli accessi sono perlopiù sequenziali
->
+> Costruttori:
+```java
+LinkedList<E>() // lista vuota
+LinkedList<E>(Collection<? extends E> c) 
+// Riempie in ordine del iteratore
+```
+
+#### DiaDia es.
+
+## Osservazioni
+```java
+java.util.List
+java.util.ArrayList
+
+add(E element) // Aggiungere in ArrayList<E>
+```
+in ***LinkedList*** è possibile
+```java
+addFirst();
+addLast();
+getFirst();
+getLast();
+removeFirst();
+removeLast();
+```
+***
+
+## Ordinamenti e Ricerche
+- Comparable, Comparator

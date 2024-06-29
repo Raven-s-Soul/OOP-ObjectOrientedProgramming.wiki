@@ -1,78 +1,112 @@
-Iterable -> Collection -> Set / List / Map
+## Sommario
+> -***Array***, sono uno strumento di basso livello.
+>### Introduzione alle Collezioni
+>- Interface Collection<E>
+>- Iterare una collezione: Iterator<E>
+>- Rimuovere elementi da una collezione
+>### Liste
+>- aggiungere elementi
+>- iterare sugli elementi della lista
+>### Ordinamento di liste
+>- Comparable, Comparator
+***
 
-Set<E> : SortedSet
-- Collezione no dup e no index
-List<E> : N/A
-- Lista normale but with index
-Map<K,V> : SortedMap
-- Coppia Key and Value no dup 1 key 1 value
+## Il Java Collection Framework (JCF)
+**Iterable** -> **Collection** -> **Set / List / Map**
 
-Implementazione:
-- List<E>
--  ArrayList<E>
--  LinkedList<E>
-- Set<E>
-- HashSet<E>
-- TreeSet<E>
-- Map<K,V>
--  HashMap<K,V>
--  TreeMap<K,V>
+> ***List<E>*** : N/A
+>- Lista normale con index
+>>-  ArrayList<E>
+>>-  LinkedList<E>
 
-Metodi Base Collection<E> :
+> ***Set<E>*** : SortedSet
+> - Collezione senza duplicati e senza index
+>>- HashSet<E>
+>>- TreeSet<E>
 
-- boolean isEmpty();
-- int size();
-- boolean contains(Object element);
-- boolean add(E element);
-- boolean remove(Object element);
-- Iterator<E> iterator();
+> ***Map<K,V>*** : SortedMap
+>- Coppia Key, Value - no duplicati (1 key = 1 value)
+>>-  HashMap<K,V>
+>>-  TreeMap<K,V>
 
-Metodi Bulk :
-- boolean containsAll(Collection<?> c);
-- boolean addAll(Collection<? extends E> c);
-- boolean removeAll(Collection<?> c);
-- boolean retainAll(Collection<?> c);
-- void clear();
+### Metodi Base Collection<E>
+>- boolean isEmpty();
+>- int size();
+>- boolean contains(Object element); // usa equals()
+>- boolean add(E element);
+>- boolean remove(Object element); // usa equals()
+>- Iterator<E> iterator();
+### Metodi Bulk
+>- boolean containsAll(Collection<?> c);
+>- boolean addAll(Collection<? extends E> c);
+>- boolean removeAll(Collection<?> c); // usa equals()
+>- boolean retainAll(Collection<?> c);
+>- void clear();
 
-P18	
+***
+# Interface Collection
+### Set<E>
+Offre tutti e soli i metodi della interface Collection, con la restrizione che le classi che la implementano si impegnano a non ammettere la presenza di elementi duplicati.
+>- sarà necessario utilizzare un meccanismo di modellazione del criterio di equivalenza tra elementi dell’insieme
+>- bisognerà utilizzarlo per definire un criterio di equivalenza tra gli elementi ospitati nell'insieme
 
-Iterare una collezione: Iterator<E>
+### List<E>
+***Possono contenere elementi duplicati*** e hanno delle operazioni specifiche, quali:
+> - `Accesso posizionale`: permette di accedere agli elementi di tipo E in base alla loro posizione nella lista (in maniera simile a quanto avviene per gli array)
+> - `Ricerca`: permette di ricercare la posizione di un elemento nella lista
 
-Gli iteratori sono creati invocando il factory
-method iterator()
+### Map<K,V>
+*Collezione di coppie chiave-valore*, operazioni specifiche, quali:
+>- Accesso per chiave: ottenere il valore associato ad una chiave
+>- Cancellare una coppia in cui compare una chiave
+>- Inserire una nuova coppia nella mappa
+>- Ottenere una collezione contente tutte le chiavi o tutti i valori
 
-Iterator<E>, munita dei metodi
--  boolean hasNext()
--  E next()
--  void remove()
+***
 
-Metodi:
+### java.util.Collections
+java.util.Collection`s`
+>- ordinamento
+>- ricerca max e min
+>- shuffle (mescolamento casuale)
+>- reverse
+>- fill...
+```java
+//Array operations
+Object[] toArray();
+<T> T[] toArray(T[] a);
+```
 
-next();
-- eccezione (che interrompe il programma) java.util.NoSuchElementException
-hasNext()
+## Iterare una collezione: Iterator
+Gli iteratori sono creati invocando il factory method `iterator()`, munita dei metodi:
+>-  boolean hasNext()
+>   - true se e solo se esiste un altro elemento da scandire
+>-  E next() 
+>   - Restituisce il prossimo elemento della collezione nella scansione corrente ed avanza
+>   - Eccezione (che interrompe il programma) java.util.NoSuchElementException
+>-  void remove()
 
-Vedere Esempio P28
+### Eccezione `next()`
 ```java
 @Test(expected = NoSuchElementException.class)
 public void testNext_oltreLaFineSollevaEccezione() {
 Iterator<String> it = this.vuota.iterator();
 it.next();
 ```
-
-
+## Iterazione
 ```java
+private List<Attrezzo> attrezzi;
 Iterator<Attrezzo> iteratore = this.attrezzi.iterator();
+
 while (iteratore.hasNext()) {
 	Attrezzo a = iteratore.next();
 	…
 }
-
-// Oppure
-for(Attrezzo a : this.attrezzi)
+for(Attrezzo a : this.attrezzi){ // Oppure
 	a.func();
+}
 ```
 
-Rimuovere elementi da una collezione
+## Rimuovere elementi da una collezione
 
 P36

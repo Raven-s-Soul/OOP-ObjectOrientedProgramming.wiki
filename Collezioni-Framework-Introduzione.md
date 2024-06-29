@@ -176,4 +176,70 @@ removeLast();
 ***
 
 ## Ordinamenti e Ricerche
-- Comparable, Comparator
+>- ordinare una lista
+>- ricercare la posizione di un elemento in una lista ordinata
+>- ricercare il min/max in una lista
+
+### Relazione d’Ordine
+Necessaria per ordinare o comparare gli elementi.
+
+- Molte importanti classi della libreria standard già implementano l’interfaccia
+```java
+// Maggiore, minore o uguale
+public int compareTo(T that); 
+
+// Esempio
+@Override
+public int compareTo(Persona that) {
+  return this.nome.compareTo(that.getNome());
+}
+```
+
+>### Ordinamento "naturale" o "interno"
+>alla stessa classe degli oggetti contenuti, che deve implementare una apposita interfaccia `java.lang.Comparable<T>`
+>- Definito dalla relazione d'ordine implementata dal metodo `compareTo()` nell’interface `Comparable<T>`
+
+>### Ordinamento "esterno"
+>ad una classe esterna alle classe degli oggetti contenuti; tale classe esiste solo con l’obbiettivo di confrontarli, si chiama comparatore e rispetta l’interfaccia `java.util.Comparator<T>`
+
+### Collections.sort()
+>Metodo statico Collections.sort(), in due versioni sovraccariche corrispondenti ai due diversi modi («naturale» vs «esterno») di fornire un criterio di ordinamento.
+```java
+public static <T extends Comparable<? super T>> void sort(List<T> list)
+```
+### Min & Max
+>- Collections.mix()
+>- Collections.max()
+```java
+public static <T extends Comparable<? super T>> T min/max(Collection<? extends T> coll)
+```
+>L’ordinamento naturale può essere definito al più una sola volta in ogni classe, e sotto classe/ereditarie.
+```java
+public class Persona implements Comparable<Persona> {
+  ...
+  @Override
+  public int compareTo(Persona that) {
+    return this.getNome().compareTo(that.getNome());
+  }
+}
+```
+>Pertanto usare ordinamento esterno
+```java
+public static <T> void sort(List<T> listaDaOrdinare, Comparator<? super T> comparatore)
+public int compare(T o1, T o2) // Esempio
+
+// Classe esterna
+import java.util.Comparator;
+public class ComparatorePerEta implements Comparator<Persona> {
+  @Override
+  public int compare(Persona p1, Persona p2) {
+    return p1.getEta() - p2.getEta();
+  }
+}
+```
+***
+## Note Finali
+`Comparable<T>` è nel package java.lang
+
+`java.util.Comparator<T>` è nel package java.util [da importare]
+- Fare Esercizio

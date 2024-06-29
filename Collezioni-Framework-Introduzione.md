@@ -14,22 +14,26 @@
 ## Il Java Collection Framework (JCF)
 **Iterable** -> **Collection** -> **Set / List / Map**
 
+> [!IMPORTANT]
 > ***List<E>*** : N/A
 >- Lista normale con index
 >>-  ArrayList<E>
 >>-  LinkedList<E>
 
+> [!IMPORTANT]
 > ***Set<E>*** : SortedSet
 > - Collezione senza duplicati e senza index
 >>- HashSet<E>
 >>- TreeSet<E>
 
+> [!IMPORTANT]
 > ***Map<K,V>*** : SortedMap
 >- Coppia Key, Value - no duplicati (1 key = 1 value)
 >>-  HashMap<K,V>
 >>-  TreeMap<K,V>
 
 ### Metodi Base Collection<E>
+> [!NOTE]
 >- boolean isEmpty();
 >- int size();
 >- boolean contains(Object element); // usa equals()
@@ -37,6 +41,7 @@
 >- boolean remove(Object element); // usa equals()
 >- Iterator<E> iterator();
 ### Metodi Bulk
+> [!NOTE]
 >- boolean containsAll(Collection<?> c);
 >- boolean addAll(Collection<? extends E> c);
 >- boolean removeAll(Collection<?> c); // usa equals()
@@ -44,23 +49,29 @@
 >- void clear();
 
 ***
+
 # Interface Collection
-### Set<E>
-Offre tutti e soli i metodi della interface Collection, con la restrizione che le classi che la implementano si impegnano a non ammettere la presenza di elementi duplicati.
->- sarà necessario utilizzare un meccanismo di modellazione del criterio di equivalenza tra elementi dell’insieme
->- bisognerà utilizzarlo per definire un criterio di equivalenza tra gli elementi ospitati nell'insieme
+> [!WARNING]
+>### Set<E>
+>Offre tutti e soli i metodi della interface Collection.
+>
+>Le classi che la implementano si impegnano a non ammettere la presenza di elementi duplicati.
+>>- sarà necessario utilizzare un meccanismo di modellazione del criterio di equivalenza tra elementi dell’insieme
+>>- bisognerà utilizzarlo per definire un criterio di equivalenza tra gli elementi ospitati nell'insieme
 
-### List<E>
-***Possono contenere elementi duplicati*** e hanno delle operazioni specifiche, quali:
-> - `Accesso posizionale`: permette di accedere agli elementi di tipo E in base alla loro posizione nella lista (in maniera simile a quanto avviene per gli array)
-> - `Ricerca`: permette di ricercare la posizione di un elemento nella lista
+> [!WARNING]
+>### List<E>
+>***Possono contenere elementi duplicati*** e hanno delle operazioni specifiche, quali:
+>> - `Accesso posizionale`: permette di accedere agli elementi di tipo E in base alla loro posizione nella lista (in maniera simile a quanto avviene per gli array)
+>> - `Ricerca`: permette di ricercare la posizione di un elemento nella lista
 
-### Map<K,V>
-*Collezione di coppie chiave-valore*, operazioni specifiche, quali:
->- Accesso per chiave: ottenere il valore associato ad una chiave
->- Cancellare una coppia in cui compare una chiave
->- Inserire una nuova coppia nella mappa
->- Ottenere una collezione contente tutte le chiavi o tutti i valori
+> [!WARNING]
+>### Map<K,V>
+>*Collezione di coppie chiave-valore*, operazioni specifiche, quali:
+>>- Accesso per chiave: ottenere il valore associato ad una chiave
+>>- Cancellare una coppia in cui compare una chiave
+>>- Inserire una nuova coppia nella mappa
+>>- Ottenere una collezione contente tutte le chiavi o tutti i valori
 
 ***
 
@@ -76,15 +87,16 @@ java.util.Collection`s`
 Object[] toArray();
 <T> T[] toArray(T[] a);
 ```
-
-## Iterare una collezione: Iterator
-Gli iteratori sono creati invocando il factory method `iterator()`, munita dei metodi:
+>[!TIP]
+>## Iterare una collezione: Iterator
+>Gli iteratori sono creati invocando il factory method `iterator()`, munita dei metodi:
 >-  boolean hasNext()
->   - true se e solo se esiste un altro elemento da scandire
+>    - true se e solo se esiste un altro elemento da scandire
 >-  E next() 
->   - Restituisce il prossimo elemento della collezione nella scansione corrente ed avanza
->   - Eccezione (che interrompe il programma) java.util.NoSuchElementException
+>    - Restituisce il prossimo elemento della collezione nella scansione corrente ed avanza
+>    - Eccezione (che interrompe il programma) java.util.NoSuchElementException
 >-  void remove()
+>    - rimuove l'ultimo elemento restituito da `next()`
 
 ### Eccezione `next()`
 ```java
@@ -106,7 +118,26 @@ for(Attrezzo a : this.attrezzi){ // Oppure
 	a.func();
 }
 ```
+>[!CAUTION]
+>## Rimuovere elementi da una collezione
+>- remove(Object o) di Collection // boolean equals(Object o))
+>- remove() di Iterator
+>    - Se si stanno cercando elementi da rimuovere attraverso un iteratore, deve poi essere usato il metodo remove() dell'iteratore stesso per renderlo «consapevole» dei cambiamenti alla «sua» collezione
 
-## Rimuovere elementi da una collezione
+***
 
-P36
+## Liste
+- E get(int index)
+- int indexOf(Object o)
+>[!NOTE]
+> `ArrayList<E>`
+> 
+> Quando il numero di elementi è prossimo alla capacità dell'array, viene istanziato un nuovo array di dimensione maggiore
+>>    - la dimensione è abbastanza stabile
+>>    - è necessario un accesso indicizzato
+>
+> `LinkedList<E>` (lista concatenata)
+>
+>>   - la dimensione può variare anche significativamente
+>>   - gli accessi sono perlopiù sequenziali
+>

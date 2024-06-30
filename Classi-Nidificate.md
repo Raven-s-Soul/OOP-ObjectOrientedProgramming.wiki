@@ -80,11 +80,50 @@ assertEquals(“inner outer”, inner.saluta());
 >- Classico esempio: comparatori
 >- Quando una classe locale fa riferimento ad una variabile locale, una copia del valore di tale variabile viene “catturata”
 >    - Non potrà accedere (e tantomeno modificare) l’originale ma solo la copia
->    - Cose sfarfugliate sul utilizzo del `final` per le variabili utilizzate.
+>    - accedere alle variabili visibili nel blocco di codice in cui vengono definite, purché siano dichiarate `final`
 
 ## Nidificate Anonime
+> [!NOTE]
+>***Le classi nidificate locali spesso sono classi usa-e-getta***
+>- Le classi anonime permettono di definire ed istanziare una classe in un'unica espressione
+```java
+Comparator<Studente> comp = new Comparator<Studente>() {
+  @Override
+  public int compare(Studente s1, Studente s2) {...}
+}; // ; necessario
+```
+> [!TIP]
+> può esisterne solo un’istanza, creata al momento stesso della definizione di classe
+>
+>Le classi nidificate anonime sono sostanzialmente delle classi nidificate locali senza nome
+>- riferimento all'oggetto della classe esterna dalla quale sono create mediante <Nome_OuterClass>.this
+>- accedere alle variabili visibili nel blocco di codice in cui vengono definite, purché siano dichiarate `final`
 
+## Codice Oggetto (.class) per Classi Nidificate
+> le classi interne vengono salvate in file di nome
+>- `<NomeOuter>$<NomeInner>.class`
+>
+> per le classi anonime, si usa un numero progressivo
+>- `<NomeOuter>.class, <NomeOuter>.class ...`
+>
+> Per le classi locali:
+>- `<NomeOuter><NomeLocal>.class`,
+>- `<NomeOuter><NomeLocal>.class` ...
+
+## Classi Statiche Nidificate
+***Le classi nidificate statiche sono classi dichiarate all'interno di altre classi usando il modificatore static***
 ```java
+public class Outer {
+  ...
+  public static class Nested {
+    ...
+  }
+}
 ```
-```java
-```
+>Le classi statiche, sono diverse da tutte le altre tipologie di classi nidificate viste sinora
+>- Le sue istanze NON sono create a partire da un oggetto della classe esterna
+>- Pertanto un'istanza di una classe statica nidificata non mantiene alcun legame con gli oggetti della classe in cui viene dichiarata
+### Utilizzo delle Classi Statiche
+>Possono essere usate quando non si ha la necessità di avere un riferimento ad un oggetto della classe esterna ma ha ancora senso mantenere le due classi (esterna vs interna) “vicine”.
+
+>***DiaDia Esercizio***

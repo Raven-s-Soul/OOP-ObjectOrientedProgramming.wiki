@@ -233,23 +233,44 @@ public class EsempioProperties {
 >In generale è da evitare sempre l’utilizzo di percorsi assoluti (ovvero che dipendono dall’ambiente di sviluppo)
 
 
+### Nomi Logici delle Risorse
+>I servizi necessari sono offerti da due classi
+>- java.lang.Class
+>- java.lang.ClassLoader (responsabile caricamento classi)
 
+***URL getResource(String name)***
+> Finds a resource with a given name
 
+***InputStream getResourceAsStream(String name)***
+> Returns an input stream for reading the specified resource
 
+>[!TIP]
+>Esistono alcune sottili differenze: a differenza dei nomi delle classi, i nomi logici delle risorse usano ‘/’ come separatore, e possono essere:
+> - Relativi: NON cominciano per ‘/’
+> - Assoluti: cominciano per ‘/’
+
+> ***Class vs Classloader***
 
 ```java
+package p;
+public class NameSolver {
+    private static final String RNS_R = "p/r.txt";
+    private static final String ABS_R = "/p/r.txt";
+    private static final String REL_R = "r.txt";
+
+    Class<?> clazz = this.getClass();
+    ClassLoader loader = clazz.getClassLoader();
+
+    System.out.println("ClassLoader.getResource(\\""+ABS_R+"\\")=\\t"+ loader.getResource(ABS_R));
+}
 ```
-```java
-```
-```java
-```
-```java
-```
-```java
-```
-```java
-```
-```java
-```
-```java
-```
+
+***Per tenere separate le risorse dal codice sorgente è buona prassi creare una cartella apposita per contenerle***
+- E’ però importante ricordarsi di includerla nel classpath
+
+***
+### Verifica «Preliminare» sulla Mancanza di Dipendenze Verso l’Ambiente di Sviluppo
+`InputStream getResourceAsStream()`
+permette di usare la risorsa anche dopo aver creato il .jar
+
+> ***DiaDia***

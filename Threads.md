@@ -32,11 +32,19 @@ public class PrintA implements Runnable {
   @Override
   public void Run(){
     <...>
+  } 
+}
+public class MainThread {
+  public static void main(String[] args) {
+    Thread t = new Thread(new PrintA()):
+    t.start();
+    for (int j=0; j<100; j++)
+      System.out.println(“Sono Main”);
   }
 }
 ```
 
-Gia il thread quando fai .start() esegue direttamente run().
+***Gia il thread quando fai .start() esegue direttamente run().***
 
 ### Assunzione di progresso finito
 
@@ -51,3 +59,29 @@ Gia il thread quando fai .start() esegue direttamente run().
 
 - Esempio -> Vedere le slide.
 - Non dice molto di utile
+
+## Esempio: Estensione della Classe Thread
+```java
+public class GreeterA extends Thread implements Runnable {
+  @Override
+  public void run() {
+    System.out.println(“Hello! I’m A”);
+  }
+}
+public class GreeterB extends Thread implements Runnable {
+  @Override
+  public void run() {
+    System.out.println(“Hello! I’m B”);
+  }
+}
+public class MultiGreeter {
+  public static void main (String[] args) {
+    Thread greeterA = new GreeterA();
+    Thread greeterB = new GreeterB();
+    Thread threadA = new Thread(greeterA);
+    Thread threadB = new Thread(greeterB);
+    threadA.start();
+    threadB.start();
+  }
+}
+```

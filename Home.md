@@ -43,7 +43,7 @@
 - [X] [20/05] [Classi Astratte e Tipi Enumerativi](./Classi-Astratte-e-Tipi-Enumerativi) (POO-20)
 - [22/05] Esercitazione - ( Battlefield )
 - [X] [25/05] [Classi Nidificate](./Classi-Nidificate) (POO-21)
-- [ ] [27/05] [IO Stream](./IO-Stream) (POO-23)
+- [X] [27/05] [IO Stream](./IO-Stream) (POO-23)
 - [29/05] Esercitazione - (Ant - Prima parte)
 - [31/05] Esercitazione - (Ant - Seconda parte)
 - [X] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)

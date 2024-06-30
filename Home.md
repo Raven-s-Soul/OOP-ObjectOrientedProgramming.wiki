@@ -38,7 +38,7 @@
 - [X] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
 - [15/05] Esercizio Riflessione (POO-18)
 - [17/05] 2° Prova in itinere PI2 in Presenza (Percorso HQ 2023-2024)
-   - [ ] [Eccezioni](./Eccezioni) (POO-19)
+   - [X] [Eccezioni](./Eccezioni) (POO-19)
 - [19/05] [Homework 3](../tree/Homework3) [Release v3.0 (589715-590659)](../releases/tag/v3.0)
 - [ ] [20/05] Classi Astratte e Tipi Enumerativi (POO-20)
 - [22/05] Esercitazione - ( Battlefield )

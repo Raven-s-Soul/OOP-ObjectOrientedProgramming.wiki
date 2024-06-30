@@ -74,6 +74,7 @@ public final int func() {...}
 public static final class Ragna{ ... }
 ```
 
+***
 ## Costanti enumerative
 
 ***Enum***

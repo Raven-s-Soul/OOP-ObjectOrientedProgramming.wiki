@@ -35,7 +35,7 @@
 - [08/05] [Esercitazione liste e set](./Esercitazione‐08-05) (POO-16)
    - [X] [Java Collection Framework: Map](./Collezioni-Mappe-Generiche) (POO-17)
 - [10/05] Esercitazione Homework 3 DiaDia
-- [ ] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
+- [X] [13/05] [Introspezione/Riflessione](./Riflessione) (POO-18)
 - [15/05] Esercizio Riflessione (POO-18)
 - [17/05] 2° Prova in itinere PI2 in Presenza (Percorso HQ 2023-2024)
    - [ ] [Eccezioni](./Eccezioni) (POO-19)

@@ -6,7 +6,7 @@
 ***
 ## Mappe
 > [!NOTE]
->Una mappa (o dizionario, o array associativo) è una collezione di coppie chiave-valore (entry), *** HashMap ****.
+>Una mappa (o dizionario, o array associativo) è una collezione di coppie chiave-valore (entry), ***HashMap***.
 >- Le chiavi, in quanto tali, sono uniche.
 >- Ad ogni chiave può essere associato un solo valore.
 ## Metodi Base

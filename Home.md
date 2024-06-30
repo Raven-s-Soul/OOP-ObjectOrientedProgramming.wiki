@@ -43,13 +43,12 @@
 - [ ] [20/05] Classi Astratte e Tipi Enumerativi (POO-20)
 - [22/05] Esercitazione - ( Battlefield )
 - [ ] [25/05] Classi Nidificate (POO-21)
-- [ ] [2x/05] Record Sealed (POO-22)
 - [ ] [27/05] IO Stream (POO-23)
 - [29/05] Esercitazione - (Ant - Prima parte)
 - [31/05] Esercitazione - (Ant - Seconda parte)
-- [ ] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
-- [ ] [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
-- [ ] [07/06] Java Record - Tipi Sealed
+- [X] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
+- [X] [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
+- [ ] [07/06] Java Record - Tipi Sealed (POO-22)
 - [12/06] Termine ultimo per la consegna di HW4
 - [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
 - [03/07] Appello - A.A. 2023-2024

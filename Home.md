@@ -48,7 +48,7 @@
 - [31/05] Esercitazione - (Ant - Seconda parte)
 - [X] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
 - [X] [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
-- [ ] [07/06] [Java Record - Tipi Sealed](./Java-Record-‐-Tipi-Sealed) (POO-22)
+- [X] [07/06] [Java Record - Tipi Sealed](./Java-Record-‐-Tipi-Sealed) (POO-22)
 - [12/06] Termine ultimo per la consegna di HW4
 - [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
 - [03/07] Appello - A.A. 2023-2024

@@ -49,11 +49,24 @@
 - [X] [03/06] [Java Thread (Prima parte)](./Threads) (POO-24)
 - [X] [05/06] [Java Thread (Seconda parte)](./Threads) (POO-24)
 - [X] [07/06] [Java Record - Tipi Sealed](./Java-Record-‐-Tipi-Sealed) (POO-22)
-- [12/06] Termine ultimo per la consegna di HW4
-- [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
-- [03/07] Appello - A.A. 2023-2024
+- [ ] [12/06] Termine ultimo per la consegna di HW4
+- [ ] [14/06] 3° Prova in itinere PI3 (Percorso HQ 2023-2024)
+- [X] [03/07] Appello - A.A. 2023-2024
 
 ***
+### L'esame completo? 
+***E' davvero difficile, non andare nel panico.***
 
+>Quiz di durata 45m, di qui 5 li perdi nel login, per 15esercizzi (6 Compilazione e 9 crocette).
+>- In generale i quiz sono molto faticosi e anche più complessi rispetto a quelli della 3° Prova in itinere.
+
+>Il programma da svolgere in `1:45m?` è molto simile a quelli dei anni passati, si assomigliano molto ma: 
+>- Non è da sottovalutare la stanchezza, ed è meglio saltare qualcosa che bloccarsi su un punto.
+>- Consiglio di svolgere le prove di esame passate, almeno 2/3 anche se non completi almeno per capire il flow dei programmi.
+
+>Consiglio di **accettare qualsiasi voto e di non rifiutare**, poiché il percorso HomeWork non è ripetibile ed è nettamente più facile avere un voto alto.
+>- ***In generale questa non è una corso dove i voti sono alti.***
+
+***
 ### Small things
 >Auto form Ctrl+A->Ctrl+I 

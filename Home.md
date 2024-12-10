@@ -65,7 +65,7 @@
 >- Consiglio di svolgere le prove di esame passate, almeno 2/3 anche se non completi almeno per capire il flow dei programmi.
 
 >Consiglio di **accettare qualsiasi voto e di non rifiutare**, poiché il percorso HomeWork non è ripetibile ed è nettamente più facile avere un voto alto.
->- ***In generale questa non è un corso dove i voti sono alti.***
+>- ***In generale questo non è un corso dove i voti sono alti.***
 
 ***
 ### Small things

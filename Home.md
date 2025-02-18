@@ -54,6 +54,12 @@
 - [X] [03/07] Appello - A.A. 2023-2024
 
 ***
+<div align="center">
+
+***Repository per [Vecchi Esami / Quiz / Tricks](https://github.com/Raven-s-Soul/DamnatioMemoriae/tree/OOP-ObjectOrientedProgramming/OOP-ObjectOrientedProgramming)***
+</div>
+
+***
 ### L'esame completo? 
 ***E' davvero difficile, non andare nel panico.***
 

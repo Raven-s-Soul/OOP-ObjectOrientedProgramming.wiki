@@ -60,6 +60,7 @@
 </div>
 
 ***
+
 ### L'esame completo? 
 ***E' davvero difficile, non andare nel panico.***
 
@@ -73,6 +74,41 @@
 >Consiglio di **accettare qualsiasi voto e di non rifiutare**, poiché il percorso HomeWork non è ripetibile ed è nettamente più facile avere un voto alto.
 >- ***In generale questo non è un corso dove i voti sono alti.***
 
-***
-### Small things
 >Auto form Ctrl+A->Ctrl+I 
+
+## License
+```
+TUTTI I DIRITTI RISERVATI.
+
+Copyright (c) 2026 Raven's Soul
+
+Questo repository contiene materiale didattico creato per scopi 
+esclusivamente personali e di studio. I contenuti 
+teorici presenti sono rielaborazioni, sintesi e schematizzazioni basate 
+anche su lezioni universitarie e slide protette da copyright.
+
+Si dichiara espressamente quanto segue:
+
+   1. PROPRIETÀ GRAFICA: Tutti i diagrammi, i grafici e gli schemi 
+      logici presenti sono stati ricreati da zero dall'autore di 
+      questo repository e costituiscono sua proprietà intellettuale.
+
+   2. FINALITÀ E LUCRO: Il materiale è fornito "così com'è", per 
+      solo fine didattico e senza alcuno scopo di lucro, nel pieno 
+      rispetto delle concessioni originali per l'uso in ambito 
+      universitario.
+
+   3. DIVIETI: È vietata la ridistribuzione, la pubblicazione su 
+      altre piattaforme o l'uso commerciale di questo materiale 
+      senza esplicita autorizzazione scritta.
+
+   4. PRECISIONE SCIENTIFICA: Per la natura tecnica degli argomenti 
+      trattati, alcune definizioni ricalcano fedelmente le fonti 
+      originali al fine di garantirne l'accuratezza e la precisione 
+      scientifica.
+
+Per le note di copyright specifiche riguardanti il materiale originale 
+dei docenti (obbligatorie per ogni uso, anche parziale), si rimanda 
+alla sezione "Fonti" o ai box di avviso presenti nei file di questo 
+repository.
+```
